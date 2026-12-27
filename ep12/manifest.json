@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep12",
+ "order": 12,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Der Urlaub",
+ "titleAr": "العطلة",
+ "durationSeconds": 1007.65,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24286881,
+   "sha256": "7f34b1b91955bd1fa6ffaddd6520aa5430d17e0b04e8ff049532259995ac6b4c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16896881,
+   "sha256": "5705820f8e7fec73740ed82a97e1c75d7f11334078cfc5f4d6217ec1c0838855"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13667548,
+   "sha256": "36dd50336f70b2011a6845ec9d92c6ec39283a305faaa42443218461ec438c15"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 233,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 233,
+  "ver": "25ae9d3b",
+  "prefix": "de-b2-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 20873,
+ "arVttSha256": "56c10fe072b86718df600ce90ba9539c855155cdda20925d30211d039e2b367d",
+ "arabicLatinLines": []
+}

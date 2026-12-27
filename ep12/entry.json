@@ -1,0 +1,1898 @@
+{
+ "id": "de-b2-ep12",
+ "kind": "podcast",
+ "level": "B2",
+ "order": 12,
+ "titleEn": "Der Urlaub",
+ "titleAr": "العطلة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1007.65,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.28
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B2, Folge zwölf.",
+   "ar": "هذا المستوى المتوسط الثاني، الحلقة الثانية عشرة.",
+   "start": 7.63,
+   "end": 11.27
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna fährt mit ihrem Sohn ans Meer. Zum ersten Mal. Vier Tage, ein Koffer und viel Regen.",
+   "ar": "تسافر آنا مع ابنها إلى البحر. لأول مرة. أربعة أيام، وحقيبة واحدة، ومطر كثير.",
+   "start": 11.62,
+   "end": 20.74
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Sie hat alles geplant. Und nichts davon wird so, wie sie es geplant hat.",
+   "ar": "لقد خططت كل شيء. ولا شيء منه سيكون كما خططت.",
+   "start": 21.09,
+   "end": 26.37
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Urlaub».",
+   "ar": "القصة عنوانها «العطلة».",
+   "start": 26.72,
+   "end": 29.44
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es geht um einen Koffer, ein Foto im Internet und einen Jungen im Regen.",
+   "ar": "الأمر يتعلق بحقيبة، وصورة على الإنترنت، وولد في المطر.",
+   "start": 29.79,
+   "end": 36.07
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 36.42,
+   "end": 41.78
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 42.13,
+   "end": 48.65
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 49.0,
+   "end": 54.64
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.64,
+   "end": 58.16
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Und? Fahrt ihr weg?",
+   "ar": "وماذا؟ هل ستسافرون؟",
+   "start": 58.51,
+   "end": 60.39
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Am Freitag. Vier Tage Ostsee.",
+   "ar": "الجمعة. أربعة أيام على بحر البلطيق.",
+   "start": 60.74,
+   "end": 64.46
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Mit dem Sohn?",
+   "ar": "مع ابنك؟",
+   "start": 64.81,
+   "end": 66.45
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Mit dem Sohn. Zum ersten Mal allein mit ihm weg.",
+   "ar": "مع ابني. لأول مرة أسافر معه وحدنا.",
+   "start": 66.8,
+   "end": 70.96
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und wie fühlt er sich?",
+   "ar": "وكيف يشعر؟",
+   "start": 71.31,
+   "end": 73.19
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Er zählt die Tage. Er hat einen Kalender an der Wand.",
+   "ar": "يعدّ الأيام. لديه تقويم على الحائط.",
+   "start": 73.54,
+   "end": 77.9
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 78.25,
+   "end": 79.29
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Ich habe eine Liste. Zwanzig Dinge. Und ich habe Angst, dass etwas fehlt.",
+   "ar": "لديّ قائمة. عشرون شيئاً. وأخاف أن ينقص شيء.",
+   "start": 79.64,
+   "end": 85.4
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Was steht auf der Liste?",
+   "ar": "ماذا على القائمة؟",
+   "start": 85.75,
+   "end": 87.67
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Regenjacken. Badehose. Medikamente. Und das Kuscheltier, ohne das er nicht schläft.",
+   "ar": "سترات مطر. سروال سباحة. أدوية. والدمية التي لا ينام بدونها.",
+   "start": 88.02,
+   "end": 94.34
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Das Wichtigste steht also drauf.",
+   "ar": "إذاً الأهم موجود عليها.",
+   "start": 94.69,
+   "end": 97.25
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich habe das Zimmer im Internet gebucht. Es sieht groß aus. Mit Blick aufs Wasser.",
+   "ar": "حجزت الغرفة على الإنترنت. تبدو كبيرة. بإطلالة على الماء.",
+   "start": 97.6,
+   "end": 104.0
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Und ist es das?",
+   "ar": "وهل هي كذلك؟",
+   "start": 104.35,
+   "end": 105.91
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Das sehe ich am Freitag.",
+   "ar": "سأرى ذلك يوم الجمعة.",
+   "start": 106.26,
+   "end": 108.46
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Wie viel kostet es?",
+   "ar": "كم تكلف؟",
+   "start": 108.81,
+   "end": 110.89
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Vierhundert Euro. Für vier Nächte.",
+   "ar": "أربعمئة يورو. لأربع ليالٍ.",
+   "start": 111.24,
+   "end": 114.92
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Das ist viel.",
+   "ar": "هذا كثير.",
+   "start": 115.27,
+   "end": 116.87
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Das ist mein erster Urlaub seit drei Jahren. Und ich habe jetzt einen festen Vertrag.",
+   "ar": "هذه أول عطلة لي منذ ثلاث سنوات. ولديّ الآن عقد دائم.",
+   "start": 117.22,
+   "end": 123.78
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Du hast es dir verdient.",
+   "ar": "لقد استحقيته.",
+   "start": 124.13,
+   "end": 126.13
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich habe es mir nicht verdient. Ich habe es gespart.",
+   "ar": "لم أستحقه. لقد ادخرته.",
+   "start": 126.48,
+   "end": 130.56
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Wie viel Gepäck?",
+   "ar": "كم من الأمتعة؟",
+   "start": 130.91,
+   "end": 132.71
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Ein Koffer. Für zwei.",
+   "ar": "حقيبة واحدة. لشخصين.",
+   "start": 133.06,
+   "end": 135.5
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Das ist mutig.",
+   "ar": "هذا جريء.",
+   "start": 135.85,
+   "end": 137.65
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Das ist die Bahn. Man kann nicht alles mitnehmen.",
+   "ar": "هذا هو القطار. لا يمكن أخذ كل شيء.",
+   "start": 138.0,
+   "end": 141.56
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Hast du die Fahrkarten?",
+   "ar": "هل لديك التذاكر؟",
+   "start": 141.91,
+   "end": 143.75
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Auf dem Telefon. Und auf Papier. Und meine Mutter hat eine Kopie.",
+   "ar": "على الهاتف. وعلى ورق. وأمي لديها نسخة.",
+   "start": 144.1,
+   "end": 149.26
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Du bist vorbereitet.",
+   "ar": "أنتِ مستعدة.",
+   "start": 149.61,
+   "end": 151.41
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Ich bin vorbereitet. Ich bin nur nicht sicher, ob es reicht.",
+   "ar": "أنا مستعدة. لكنني لست متأكدة أن هذا يكفي.",
+   "start": 151.76,
+   "end": 156.08
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Was könnte fehlen?",
+   "ar": "ماذا يمكن أن ينقص؟",
+   "start": 156.43,
+   "end": 158.39
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich weiß nicht. Das ist das Problem.",
+   "ar": "لا أعرف. هذه هي المشكلة.",
+   "start": 158.74,
+   "end": 161.54
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Dann nimm einen Regenschirm mit.",
+   "ar": "إذاً خذي مظلة معك.",
+   "start": 161.89,
+   "end": 164.13
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Ich habe zwei.",
+   "ar": "لديّ اثنتان.",
+   "start": 164.48,
+   "end": 166.08
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 166.43,
+   "end": 171.07
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Am Freitag fahren Anna und ihr Sohn ans Meer.",
+   "ar": "يوم الجمعة تسافر آنا وابنها إلى البحر.",
+   "start": 171.42,
+   "end": 175.5
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Vier Tage Ostsee. Vierhundert Euro.",
+   "ar": "أربعة أيام على بحر البلطيق. أربعمئة يورو.",
+   "start": 175.85,
+   "end": 179.17
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Ein Koffer für zwei.",
+   "ar": "حقيبة واحدة لشخصين.",
+   "start": 179.52,
+   "end": 181.64
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Sie hat eine Liste mit zwanzig Dingen.",
+   "ar": "لديها قائمة بعشرين شيئاً.",
+   "start": 181.99,
+   "end": 185.27
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ich habe es gespart, nicht verdient.",
+   "ar": "لقد ادخرته، لا استحقيته.",
+   "start": 185.62,
+   "end": 188.54
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Der Urlaub» heißt: freie Tage, die man nicht zu Hause verbringt.",
+   "ar": "«Der Urlaub» تعني: أيام عطلة لا يقضيها المرء في البيت.",
+   "start": 188.89,
+   "end": 194.45
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "«Die Regenjacke» ist eine Jacke für Regenwetter.",
+   "ar": "«Die Regenjacke» هي سترة للمطر.",
+   "start": 194.8,
+   "end": 199.0
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "«Buchen» heißt: ein Zimmer oder eine Fahrt für später kaufen.",
+   "ar": "«Buchen» تعني: أن تحجز غرفة أو رحلة مسبقاً.",
+   "start": 199.35,
+   "end": 204.95
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ich bin vorbereitet. Ich bin nur nicht sicher, ob es reicht.",
+   "ar": "أنا مستعدة. لكنني لست متأكدة أن هذا يكفي.",
+   "start": 205.95,
+   "end": 210.11
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Und? Wie ist es?",
+   "ar": "وماذا؟ كيف الأمر؟",
+   "start": 210.46,
+   "end": 212.54
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Wir sind da. Seit einer Stunde.",
+   "ar": "وصلنا. منذ ساعة.",
+   "start": 212.89,
+   "end": 216.21
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und das Zimmer?",
+   "ar": "والغرفة؟",
+   "start": 216.56,
+   "end": 218.0
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Es ist halb so groß wie auf dem Foto.",
+   "ar": "إنها نصف حجمها في الصورة.",
+   "start": 218.35,
+   "end": 221.31
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und der Blick aufs Wasser?",
+   "ar": "والإطلالة على الماء؟",
+   "start": 221.66,
+   "end": 223.66
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Man sieht ein Stück Wasser. Wenn man sich aus dem Fenster lehnt.",
+   "ar": "ترى قليلاً من الماء. إذا انحنيت من النافذة.",
+   "start": 224.01,
+   "end": 228.33
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Und dein Sohn?",
+   "ar": "وابنك؟",
+   "start": 228.68,
+   "end": 230.16
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Es regnet.» Und dann hat er nichts mehr gesagt.",
+   "ar": "قال: «إنها تمطر.» ثم لم يقل شيئاً بعد ذلك.",
+   "start": 230.51,
+   "end": 235.91
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Wie viel regnet es?",
+   "ar": "كم تمطر؟",
+   "start": 236.26,
+   "end": 238.5
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Alles. Es regnet alles.",
+   "ar": "كل شيء. تمطر كل شيء.",
+   "start": 238.85,
+   "end": 242.01
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Was macht ihr jetzt?",
+   "ar": "وماذا تفعلان الآن؟",
+   "start": 242.36,
+   "end": 244.08
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Wir sitzen im Zimmer. Er sieht aus dem Fenster. Ich sehe auf das Telefon.",
+   "ar": "نجلس في الغرفة. ينظر من النافذة. وأنظر إلى الهاتف.",
+   "start": 244.43,
+   "end": 251.43
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 251.78,
+   "end": 252.86
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Dann habe ich gesagt: «Zieh die Regenjacke an.»",
+   "ar": "ثم قلت: «ارتدِ سترة المطر.»",
+   "start": 253.21,
+   "end": 256.45
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Ihr geht raus? Bei dem Wetter?",
+   "ar": "هل تخرجان؟ في هذا الطقس؟",
+   "start": 256.8,
+   "end": 259.96
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Ich habe vierhundert Euro bezahlt. Ich bleibe nicht im Zimmer.",
+   "ar": "دفعت أربعمئة يورو. لن أبقى في الغرفة.",
+   "start": 260.31,
+   "end": 264.47
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 264.82,
+   "end": 266.1
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Er ist sofort aufgestanden. Er hat die Jacke schon angehabt.",
+   "ar": "قام فوراً. كان قد ارتدى السترة بالفعل.",
+   "start": 266.45,
+   "end": 271.29
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Nachdem er den ganzen Tag am Fenster gestanden hatte.",
+   "ar": "بعد أن وقف طوال اليوم عند النافذة.",
+   "start": 271.64,
+   "end": 276.24
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Genau so. Nachdem er den ganzen Tag gewartet hatte, war er in einer Minute fertig.",
+   "ar": "بالضبط. بعد أن انتظر طوال اليوم، كان جاهزاً في دقيقة.",
+   "start": 276.59,
+   "end": 283.91
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 284.26,
+   "end": 285.38
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Dann sind wir zum Strand gegangen. Zwölf Minuten. Im Regen.",
+   "ar": "ثم ذهبنا إلى الشاطئ. اثنتي عشرة دقيقة. تحت المطر.",
+   "start": 285.73,
+   "end": 291.09
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 291.44,
+   "end": 292.52
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Es war leer. Nur ein Mann mit einem Hund. Und wir drei.",
+   "ar": "كان فارغاً. فقط رجل مع كلب. ونحن الثلاثة.",
+   "start": 292.87,
+   "end": 298.19
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Drei?",
+   "ar": "ثلاثة؟",
+   "start": 298.54,
+   "end": 299.66
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Zwei. Ich meine zwei. Der Hund war nicht unserer.",
+   "ar": "اثنان. أعني اثنين. الكلب لم يكن كلبنا.",
+   "start": 300.01,
+   "end": 304.33
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Was hat er gesagt?",
+   "ar": "وماذا قال؟",
+   "start": 304.68,
+   "end": 306.24
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Mama, das Meer ist größer als im Fernsehen.»",
+   "ar": "قال: «ماما، البحر أكبر من التلفاز.»",
+   "start": 306.59,
+   "end": 311.63
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Das ist ein guter Satz.",
+   "ar": "هذه جملة جيدة.",
+   "start": 311.98,
+   "end": 314.06
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Dann hat er die Schuhe ausgezogen und ist ins Wasser gelaufen.",
+   "ar": "ثم خلع حذاءه وركض إلى الماء.",
+   "start": 314.41,
+   "end": 318.93
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Bei dem Wetter?",
+   "ar": "في هذا الطقس؟",
+   "start": 319.28,
+   "end": 320.72
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Bei jedem Wetter. Er ist sechs.",
+   "ar": "في أي طقس. عمره ست سنوات.",
+   "start": 321.07,
+   "end": 324.23
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 324.58,
+   "end": 325.5
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich habe gelacht. Zum ersten Mal seit Wochen.",
+   "ar": "ضحكت. لأول مرة منذ أسابيع.",
+   "start": 325.85,
+   "end": 329.53
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 329.88,
+   "end": 331.2
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Weil ich im Regen stand, mit zwei Regenschirmen, und weil es egal war.",
+   "ar": "لأنني وقفت في المطر، بمظلتين، ولأن ذلك لم يكن مهماً.",
+   "start": 331.55,
+   "end": 337.19
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Und der Regen?",
+   "ar": "والمطر؟",
+   "start": 337.54,
+   "end": 338.98
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Der Regen hat aufgehört. Nachdem wir nass waren.",
+   "ar": "توقف المطر. بعد أن كنا قد ابتللنا.",
+   "start": 339.33,
+   "end": 343.21
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Das ist immer so.",
+   "ar": "هكذا يحدث دائماً.",
+   "start": 343.56,
+   "end": 345.08
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Das ist ungerecht.",
+   "ar": "هذا غير عادل.",
+   "start": 345.43,
+   "end": 347.59
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Das ist das Meer.",
+   "ar": "هذا هو البحر.",
+   "start": 347.94,
+   "end": 349.74
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 350.09,
+   "end": 354.09
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Das Zimmer ist halb so groß wie auf dem Foto.",
+   "ar": "الغرفة نصف حجمها في الصورة.",
+   "start": 354.44,
+   "end": 358.48
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Es regnet alles.",
+   "ar": "تمطر كل شيء.",
+   "start": 358.83,
+   "end": 361.15
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Zieh die Regenjacke an.",
+   "ar": "ارتدِ سترة المطر.",
+   "start": 361.5,
+   "end": 363.54
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Nachdem er den ganzen Tag gewartet hatte, war er in einer Minute fertig.",
+   "ar": "بعد أن انتظر طوال اليوم، كان جاهزاً في دقيقة.",
+   "start": 363.89,
+   "end": 370.53
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Das Meer ist größer als im Fernsehen.",
+   "ar": "البحر أكبر من التلفاز.",
+   "start": 370.88,
+   "end": 374.12
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "«Der Strand» ist der Ort am Wasser, wo der Sand ist.",
+   "ar": "«Der Strand» هو المكان عند الماء حيث الرمل.",
+   "start": 374.47,
+   "end": 378.67
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "«Anziehen» heißt: Kleidung an den Körper tun.",
+   "ar": "«Anziehen» تعني: أن تضع الملابس على الجسم.",
+   "start": 379.02,
+   "end": 382.78
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "«Aufhören» heißt: nicht mehr weitergehen.",
+   "ar": "«Aufhören» تعني: أن يتوقف.",
+   "start": 383.13,
+   "end": 386.61
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Der Regen hat aufgehört, nachdem wir nass waren.",
+   "ar": "توقف المطر بعد أن كنا قد ابتللنا.",
+   "start": 387.61,
+   "end": 391.61
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und? Der nächste Morgen?",
+   "ar": "وماذا؟ الصباح التالي؟",
+   "start": 391.96,
+   "end": 394.6
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich bin um sechs aufgewacht. Es war hell.",
+   "ar": "استيقظت في السادسة. كان الجو مضيئاً.",
+   "start": 394.95,
+   "end": 398.27
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Sonne?",
+   "ar": "شمس؟",
+   "start": 398.62,
+   "end": 399.7
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Sonne. Und kein einziger Mensch am Strand.",
+   "ar": "شمس. ولا إنسان واحد على الشاطئ.",
+   "start": 400.05,
+   "end": 403.97
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und dein Sohn?",
+   "ar": "وابنك؟",
+   "start": 404.32,
+   "end": 405.84
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Er hat geschlafen. Mit dem Kuscheltier im Arm.",
+   "ar": "كان نائماً. والدمية في ذراعه.",
+   "start": 406.19,
+   "end": 409.95
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Hast du ihn geweckt?",
+   "ar": "هل أيقظتِه؟",
+   "start": 410.3,
+   "end": 412.02
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Ich habe ihn geweckt. Vor sieben. Zum ersten Mal in seinem Leben.",
+   "ar": "أيقظته. قبل السابعة. لأول مرة في حياته.",
+   "start": 412.37,
+   "end": 417.97
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 418.32,
+   "end": 419.32
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Warum?» Und dann hat er das Meer gesehen.",
+   "ar": "قال: «لماذا؟» ثم رأى البحر.",
+   "start": 419.67,
+   "end": 424.39
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 424.74,
+   "end": 425.9
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Dann ist er gerannt. Ohne Jacke. Ohne Schuhe. Ohne alles.",
+   "ar": "ثم ركض. بلا سترة. بلا حذاء. بلا شيء.",
+   "start": 426.25,
+   "end": 431.53
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 431.88,
+   "end": 432.92
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Ich habe mich hingesetzt. In den Sand. Und ich habe nichts gemacht.",
+   "ar": "جلست. في الرمل. ولم أفعل شيئاً.",
+   "start": 433.27,
+   "end": 438.11
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Nichts?",
+   "ar": "لا شيء؟",
+   "start": 438.46,
+   "end": 439.66
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Zwanzig Minuten lang nichts. Kein Telefon. Keine Liste. Keine Arbeit.",
+   "ar": "لا شيء لعشرين دقيقة. لا هاتف. لا قائمة. لا عمل.",
+   "start": 440.01,
+   "end": 446.49
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Das ist die längste Zeit seit Jahren.",
+   "ar": "هذا أطول وقت منذ سنوات.",
+   "start": 446.84,
+   "end": 450.2
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Das habe ich auch gedacht. Und dann habe ich geweint.",
+   "ar": "فكرت في ذلك أيضاً. ثم بكيت.",
+   "start": 450.55,
+   "end": 454.55
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 454.9,
+   "end": 455.9
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Weil ich drei Jahre gearbeitet habe, ohne einmal zu sitzen.",
+   "ar": "لأنني عملت ثلاث سنوات دون أن أجلس مرة واحدة.",
+   "start": 456.25,
+   "end": 461.53
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Und dein Sohn?",
+   "ar": "وابنك؟",
+   "start": 461.88,
+   "end": 463.56
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Er hat es nicht gesehen. Er war im Wasser.",
+   "ar": "لم يرَ ذلك. كان في الماء.",
+   "start": 463.91,
+   "end": 466.83
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Wie viele Tage habt ihr noch?",
+   "ar": "كم يوماً بقي لكما؟",
+   "start": 467.18,
+   "end": 469.38
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Zwei. Und morgen soll es wieder regnen.",
+   "ar": "يومان. ويقال إنها ستمطر غداً.",
+   "start": 469.73,
+   "end": 473.33
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 473.68,
+   "end": 474.84
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Dann ziehen wir die Regenjacken an.",
+   "ar": "حينها نرتدي سترات المطر.",
+   "start": 475.19,
+   "end": 477.43
+  },
+  {
+   "n": 130,
+   "speaker": "Jonas",
+   "en": "Du hast dich verändert.",
+   "ar": "لقد تغيرتِ.",
+   "start": 477.78,
+   "end": 479.38
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Ich habe mich nicht verändert. Ich habe nur angehalten.",
+   "ar": "لم أتغير. أنا فقط توقفت.",
+   "start": 479.73,
+   "end": 484.05
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Wie fährt man nach Hause?",
+   "ar": "كيف يعود المرء إلى البيت؟",
+   "start": 484.4,
+   "end": 486.48
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Mit dem Zug. Am Montag. Mit Sand in den Schuhen.",
+   "ar": "بالقطار. يوم الاثنين. ومع رمل في الأحذية.",
+   "start": 486.83,
+   "end": 491.63
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Und was nimmst du mit?",
+   "ar": "وماذا تأخذين معك؟",
+   "start": 491.98,
+   "end": 493.94
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Ein Foto. Und einen Satz.",
+   "ar": "صورة. وجملة.",
+   "start": 494.29,
+   "end": 497.25
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Welchen Satz?",
+   "ar": "أي جملة؟",
+   "start": 497.6,
+   "end": 499.2
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Es war nicht der Urlaub, den ich geplant hatte. Es war besser.",
+   "ar": "لم تكن العطلة التي خططت لها. كانت أفضل.",
+   "start": 499.55,
+   "end": 504.11
+  },
+  {
+   "n": 138,
+   "speaker": "Jonas",
+   "en": "Sag es noch einmal.",
+   "ar": "قوليها مرة أخرى.",
+   "start": 504.46,
+   "end": 506.34
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Es war nicht der Urlaub, den ich geplant hatte. Es war besser.",
+   "ar": "لم تكن العطلة التي خططت لها. كانت أفضل.",
+   "start": 506.69,
+   "end": 511.01
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 511.36,
+   "end": 515.68
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Am nächsten Morgen war die Sonne da.",
+   "ar": "في الصباح التالي كانت الشمس موجودة.",
+   "start": 516.03,
+   "end": 519.11
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Anna hat zwanzig Minuten nichts gemacht.",
+   "ar": "لم تفعل آنا شيئاً لعشرين دقيقة.",
+   "start": 519.46,
+   "end": 523.54
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Sie hat geweint, und ihr Sohn war im Wasser.",
+   "ar": "بكت، وكان ابنها في الماء.",
+   "start": 523.89,
+   "end": 527.29
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Morgen regnet es wieder. Dann ziehen wir die Regenjacken an.",
+   "ar": "غداً تمطر مرة أخرى. حينها نرتدي سترات المطر.",
+   "start": 527.64,
+   "end": 532.16
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Es war besser.",
+   "ar": "كانت أفضل.",
+   "start": 532.51,
+   "end": 533.83
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "«Aufwachen» heißt: aus dem Schlaf kommen.",
+   "ar": "«Aufwachen» تعني: أن تستيقظ.",
+   "start": 534.18,
+   "end": 537.74
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "«Der Sand» ist das, was am Strand unter den Füßen liegt.",
+   "ar": "«Der Sand» هو ما يوجد تحت القدمين على الشاطئ.",
+   "start": 538.09,
+   "end": 542.69
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "«Anhalten» heißt hier: aufhören zu laufen und stillstehen.",
+   "ar": "«Anhalten» تعني هنا: أن تتوقف عن الجري وتقف ساكناً.",
+   "start": 543.04,
+   "end": 548.2
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Ich habe nur angehalten.",
+   "ar": "أنا فقط توقفت.",
+   "start": 549.2,
+   "end": 551.36
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "والآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 551.71,
+   "end": 556.23
+  },
+  {
+   "n": 151,
+   "speaker": "Jonas",
+   "en": "Wohin fahren Anna und ihr Sohn?",
+   "ar": "إلى أين تسافر آنا وابنها؟",
+   "start": 556.58,
+   "end": 559.74
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "An die Ostsee. Vier Tage.",
+   "ar": "إلى بحر البلطيق. أربعة أيام.",
+   "start": 560.09,
+   "end": 562.85
+  },
+  {
+   "n": 153,
+   "speaker": "Jonas",
+   "en": "Wie ist das Wetter am ersten Tag?",
+   "ar": "كيف الطقس في اليوم الأول؟",
+   "start": 563.2,
+   "end": 566.16
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Es regnet. Den ganzen Tag.",
+   "ar": "تمطر. طوال اليوم.",
+   "start": 566.51,
+   "end": 569.47
+  },
+  {
+   "n": 155,
+   "speaker": "Jonas",
+   "en": "Was macht der Sohn im Regen?",
+   "ar": "وماذا يفعل الابن في المطر؟",
+   "start": 569.82,
+   "end": 572.3
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Er zieht die Schuhe aus und läuft ins Wasser.",
+   "ar": "يخلع حذاءه ويركض إلى الماء.",
+   "start": 572.65,
+   "end": 576.17
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 576.52,
+   "end": 579.16
+  },
+  {
+   "n": 158,
+   "speaker": "Jonas",
+   "en": "Wohin fahren Anna und ihr Sohn?",
+   "ar": "إلى أين تسافر آنا وابنها؟",
+   "start": 579.51,
+   "end": 582.63
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "An die Ostsee. Vier Tage.",
+   "ar": "إلى بحر البلطيق. أربعة أيام.",
+   "start": 582.98,
+   "end": 585.54
+  },
+  {
+   "n": 160,
+   "speaker": "Jonas",
+   "en": "Wie ist das Wetter am ersten Tag?",
+   "ar": "كيف الطقس في اليوم الأول؟",
+   "start": 585.89,
+   "end": 588.77
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Es regnet. Den ganzen Tag.",
+   "ar": "تمطر. طوال اليوم.",
+   "start": 589.12,
+   "end": 592.64
+  },
+  {
+   "n": 162,
+   "speaker": "Jonas",
+   "en": "Was macht der Sohn im Regen?",
+   "ar": "وماذا يفعل الابن في المطر؟",
+   "start": 592.99,
+   "end": 595.87
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Er zieht die Schuhe aus und läuft ins Wasser.",
+   "ar": "يخلع حذاءه ويركض إلى الماء.",
+   "start": 596.22,
+   "end": 599.46
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 599.81,
+   "end": 605.13
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Wie viel kostet das Zimmer? Ihre Runde.",
+   "ar": "كم تكلف الغرفة؟ دوركم.",
+   "start": 605.48,
+   "end": 609.28
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Vierhundert Euro für vier Nächte.",
+   "ar": "أربعمئة يورو لأربع ليالٍ.",
+   "start": 614.96,
+   "end": 617.68
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Wie groß ist das Zimmer wirklich? Ihre Runde.",
+   "ar": "كم حجم الغرفة حقاً؟ دوركم.",
+   "start": 618.03,
+   "end": 621.99
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Halb so groß wie auf dem Foto.",
+   "ar": "نصف حجمها في الصورة.",
+   "start": 627.67,
+   "end": 630.15
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Wann hört der Regen auf? Ihre Runde.",
+   "ar": "متى يتوقف المطر؟ دوركم.",
+   "start": 630.5,
+   "end": 634.22
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Nachdem sie nass waren.",
+   "ar": "بعد أن ابتلّا.",
+   "start": 639.9,
+   "end": 641.98
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Was macht Anna am zweiten Morgen? Ihre Runde.",
+   "ar": "ماذا تفعل آنا في الصباح الثاني؟ دوركم.",
+   "start": 642.33,
+   "end": 646.45
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Sie sitzt im Sand und macht nichts.",
+   "ar": "تجلس في الرمل ولا تفعل شيئاً.",
+   "start": 647.45,
+   "end": 650.61
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «nachdem» und «bevor». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «nachdem» و«bevor». استمعوا إلى الأمثلة.",
+   "start": 650.96,
+   "end": 656.08
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nachdem wir gepackt hatten, sind wir zum Bahnhof gefahren.",
+   "ar": "بعد أن حزمنا، ذهبنا إلى المحطة.",
+   "start": 656.43,
+   "end": 660.91
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nachdem es aufgehört hatte zu regnen, sind wir zum Strand gegangen.",
+   "ar": "بعد أن توقف المطر، ذهبنا إلى الشاطئ.",
+   "start": 661.26,
+   "end": 665.82
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Bevor wir fahren, prüfe ich die Fahrkarten.",
+   "ar": "قبل أن نسافر، أتحقق من التذاكر.",
+   "start": 666.17,
+   "end": 669.89
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Bei «nachdem» ist der erste Satz eine Zeit früher: Plusquamperfekt.",
+   "ar": "مع «nachdem» تكون الجملة الأولى في زمن أسبق: الماضي التام.",
+   "start": 670.24,
+   "end": 675.92
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Also: hatte gepackt, war angekommen, hatte gewartet.",
+   "ar": "أي: «hatte gepackt»، «war angekommen»، «hatte gewartet».",
+   "start": 676.27,
+   "end": 682.27
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Und das Verb steht am Ende: Nachdem wir gepackt hatten.",
+   "ar": "والفعل يأتي في النهاية: «Nachdem wir gepackt hatten».",
+   "start": 682.62,
+   "end": 687.34
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "«Bevor» ist das Gegenteil: Bevor wir fahren, prüfe ich die Fahrkarten.",
+   "ar": "«Bevor» هي العكس: «Bevor wir fahren, prüfe ich die Fahrkarten».",
+   "start": 688.34,
+   "end": 694.38
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 694.73,
+   "end": 699.33
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Am Freitag fahren wir ans Meer.",
+   "ar": "يوم الجمعة نسافر إلى البحر.",
+   "start": 699.68,
+   "end": 702.32
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Ein Koffer für zwei.",
+   "ar": "حقيبة واحدة لشخصين.",
+   "start": 702.67,
+   "end": 704.75
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Es regnet alles.",
+   "ar": "تمطر كل شيء.",
+   "start": 705.1,
+   "end": 707.22
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Zieh die Regenjacke an.",
+   "ar": "ارتدِ سترة المطر.",
+   "start": 707.57,
+   "end": 709.65
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Das Meer ist größer als im Fernsehen.",
+   "ar": "البحر أكبر من التلفاز.",
+   "start": 710.0,
+   "end": 713.0
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nachdem wir nass waren, hat der Regen aufgehört.",
+   "ar": "بعد أن ابتللنا، توقف المطر.",
+   "start": 713.35,
+   "end": 717.23
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Ich habe nur angehalten.",
+   "ar": "أنا فقط توقفت.",
+   "start": 717.58,
+   "end": 719.46
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Es war besser, als ich geplant hatte.",
+   "ar": "كانت أفضل مما خططت.",
+   "start": 720.46,
+   "end": 723.1
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über eine Reise, die anders war als geplant.",
+   "ar": "التمرين الأخير: ست جمل عن سفر كان مختلفاً عن المخطط.",
+   "start": 723.45,
+   "end": 730.29
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Ich hatte alles gebucht, bevor ich gefahren bin.",
+   "ar": "كنت قد حجزت كل شيء قبل أن أسافر.",
+   "start": 730.64,
+   "end": 733.92
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Nachdem ich den Koffer gepackt hatte, war ich ruhiger.",
+   "ar": "بعد أن حزمت الحقيبة، شعرت بهدوء أكثر.",
+   "start": 734.27,
+   "end": 737.83
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Das Zimmer war kleiner als auf dem Foto.",
+   "ar": "كانت الغرفة أصغر من الصورة.",
+   "start": 738.18,
+   "end": 741.58
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Nachdem es geregnet hatte, war der Strand leer.",
+   "ar": "بعد أن أمطرت، كان الشاطئ فارغاً.",
+   "start": 741.93,
+   "end": 745.77
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Ich habe nicht gewartet, bis das Wetter besser wurde.",
+   "ar": "لم أنتظر حتى يتحسن الطقس.",
+   "start": 746.12,
+   "end": 749.52
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Und am Ende war es besser, als ich gedacht hatte.",
+   "ar": "وفي النهاية كان أفضل مما ظننت.",
+   "start": 749.87,
+   "end": 753.67
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 754.02,
+   "end": 760.1
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Nummer eins. Am Freitag fahren wir ans Meer.",
+   "ar": "الجملة الأولى: يوم الجمعة نسافر إلى البحر.",
+   "start": 760.45,
+   "end": 765.29
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am Freitag fahren wir ans Meer. Ihre Runde.",
+   "ar": "ومرة أخرى: يوم الجمعة نسافر إلى البحر. دوركم.",
+   "start": 765.64,
+   "end": 770.84
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ein Koffer für zwei.",
+   "ar": "الجملة الثانية: حقيبة واحدة لشخصين.",
+   "start": 776.52,
+   "end": 780.0
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ein Koffer für zwei. Ihre Runde.",
+   "ar": "ومرة أخرى: حقيبة واحدة لشخصين. دوركم.",
+   "start": 780.35,
+   "end": 785.43
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Nummer drei. Es regnet alles.",
+   "ar": "الجملة الثالثة: تمطر كل شيء.",
+   "start": 791.11,
+   "end": 794.59
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es regnet alles. Ihre Runde.",
+   "ar": "ومرة أخرى: تمطر كل شيء. دوركم.",
+   "start": 794.94,
+   "end": 800.06
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Nummer vier. Zieh die Regenjacke an.",
+   "ar": "الجملة الرابعة: ارتدِ سترة المطر.",
+   "start": 805.74,
+   "end": 809.26
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Noch einmal: Zieh die Regenjacke an. Ihre Runde.",
+   "ar": "ومرة أخرى: ارتدِ سترة المطر. دوركم.",
+   "start": 809.61,
+   "end": 814.57
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Das Meer ist größer als im Fernsehen.",
+   "ar": "الجملة الخامسة: البحر أكبر من التلفاز.",
+   "start": 820.25,
+   "end": 824.85
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das Meer ist größer als im Fernsehen. Ihre Runde.",
+   "ar": "ومرة أخرى: البحر أكبر من التلفاز. دوركم.",
+   "start": 825.2,
+   "end": 831.72
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Nachdem wir nass waren, hat der Regen aufgehört.",
+   "ar": "الجملة السادسة: بعد أن ابتللنا، توقف المطر.",
+   "start": 837.4,
+   "end": 842.96
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Noch einmal: Nachdem wir nass waren, hat der Regen aufgehört. Ihre Runde.",
+   "ar": "ومرة أخرى: بعد أن ابتللنا، توقف المطر. دوركم.",
+   "start": 843.31,
+   "end": 849.91
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich habe zwanzig Minuten nichts gemacht.",
+   "ar": "الجملة السابعة: لم أفعل شيئاً لعشرين دقيقة.",
+   "start": 855.59,
+   "end": 861.27
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe zwanzig Minuten nichts gemacht. Ihre Runde.",
+   "ar": "ومرة أخرى: لم أفعل شيئاً لعشرين دقيقة. دوركم.",
+   "start": 861.62,
+   "end": 867.82
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich habe nur angehalten.",
+   "ar": "الجملة الثامنة: أنا فقط توقفت.",
+   "start": 873.5,
+   "end": 877.06
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe nur angehalten. Ihre Runde.",
+   "ar": "ومرة أخرى: أنا فقط توقفت. دوركم.",
+   "start": 877.41,
+   "end": 882.49
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Nummer neun. Es war nicht der Urlaub, den ich geplant hatte.",
+   "ar": "الجملة التاسعة: لم تكن العطلة التي خططت لها.",
+   "start": 888.17,
+   "end": 893.33
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es war nicht der Urlaub, den ich geplant hatte. Ihre Runde.",
+   "ar": "ومرة أخرى: لم تكن العطلة التي خططت لها. دوركم.",
+   "start": 893.68,
+   "end": 899.92
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Es war besser.",
+   "ar": "الجملة العاشرة: كانت أفضل.",
+   "start": 905.6,
+   "end": 908.48
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es war besser. Ihre Runde.",
+   "ar": "ومرة أخرى: كانت أفضل. دوركم.",
+   "start": 909.48,
+   "end": 913.64
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 919.32,
+   "end": 922.0
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eine Reise, die anders war als geplant.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن سفر كان مختلفاً عن المخطط.",
+   "start": 922.35,
+   "end": 929.43
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «nachdem» und dem Plusquamperfekt.",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«nachdem» والماضي التام.",
+   "start": 929.78,
+   "end": 937.26
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Es war besser, als ich geplant hatte» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «كانت أفضل مما خططت» بصوت عالٍ.",
+   "start": 937.61,
+   "end": 944.13
+  },
+  {
+   "n": 222,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 944.48,
+   "end": 949.8
+  },
+  {
+   "n": 223,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 950.15,
+   "end": 954.83
+  },
+  {
+   "n": 224,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 955.18,
+   "end": 959.9
+  },
+  {
+   "n": 225,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kommt Frau Reuter mit einer Bitte zu Anna, und Anna sagt zum ersten Mal nein.",
+   "ar": "في الحلقة القادمة تأتي السيدة رويتر إلى آنا بطلب، وتقول آنا لا لأول مرة.",
+   "start": 960.25,
+   "end": 967.53
+  },
+  {
+   "n": 226,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 967.88,
+   "end": 973.08
+  },
+  {
+   "n": 227,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 973.43,
+   "end": 979.43
+  },
+  {
+   "n": 228,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 979.78,
+   "end": 984.98
+  },
+  {
+   "n": 229,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الثاني.",
+   "start": 985.33,
+   "end": 989.73
+  },
+  {
+   "n": 230,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 990.08,
+   "end": 994.08
+  },
+  {
+   "n": 231,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 994.43,
+   "end": 999.99
+  },
+  {
+   "n": 232,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1000.34,
+   "end": 1004.06
+  },
+  {
+   "n": 233,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 1004.41,
+   "end": 1007.65
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 233,
+  "ver": "25ae9d3b",
+  "prefix": "de-b2-ep12"
+ }
+}
