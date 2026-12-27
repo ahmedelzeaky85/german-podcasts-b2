@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep01",
+ "order": 1,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Das Vorstellungsgespräch",
+ "titleAr": "مقابلة العمل",
+ "durationSeconds": 985.86,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23935774,
+   "sha256": "898aac8788f7698039e88e0e1886d5c76f92840a65a44dfe8e1b939074cfddfa"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16632752,
+   "sha256": "580816ce529d54221511f072ac4ee89903b419ff1d8de395d5dce5ad4b67ab4a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13438592,
+   "sha256": "2003ffad8217d6ce8cbc77228fa4dec91b199216d01dd8e3834096c7e834fc27"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 218,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 218,
+  "ver": "5b2e748c",
+  "prefix": "de-b2-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 20562,
+ "arVttSha256": "382a25d9cbe11dca378bac734263fa47aba148ea9bbe8f0f633ac5554f9a690a",
+ "arabicLatinLines": []
+}
