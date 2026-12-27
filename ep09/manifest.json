@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep09",
+ "order": 9,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die Fortbildung",
+ "titleAr": "الدورة التدريبية",
+ "durationSeconds": 1054.76,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25665039,
+   "sha256": "1ba185afab9d7065f093f7ff7077e9a84048b33298220e7b9e970d7923cd4c39"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17835066,
+   "sha256": "f77ead2b215b715351c6b8f115a538baa97d58617e7fd732b78d5833cc55aabf"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14468347,
+   "sha256": "550fe6228cf927e823ffb9bcb9faa70b3201444f0afb1cd54e383b0ed61ffd3b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 223,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 223,
+  "ver": "0ae77777",
+  "prefix": "de-b2-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 21526,
+ "arVttSha256": "da56926b6cc05e5f2129f98a94d19799dfd91b8f027451f5757b4853da5b6548",
+ "arabicLatinLines": []
+}
