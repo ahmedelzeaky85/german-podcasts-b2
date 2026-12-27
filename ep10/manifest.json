@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep10",
+ "order": 10,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Der Neue",
+ "titleAr": "الزميل الجديد",
+ "durationSeconds": 918.82,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21910881,
+   "sha256": "9011e15980e34a8d3e6f4396700799be4311a620c7ba676a579644d024b3fa91"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15274630,
+   "sha256": "a03c22be549aa166a8ce09d6352eee77c05cb03b6d3710e5fdffde9fd02aac99"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12401397,
+   "sha256": "df24402854c4e7372219323b3f15ced625770ff775fb35f224721b37e6becea4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 213,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 213,
+  "ver": "37fb0eff",
+  "prefix": "de-b2-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 19560,
+ "arVttSha256": "dfbc43e2e47e7a372cb18696d9c6b2abc894cc4ead1b3988a594db6323bcd23d",
+ "arabicLatinLines": []
+}
