@@ -1,0 +1,2000 @@
+{
+ "id": "de-b2-ep14",
+ "kind": "podcast",
+ "level": "B2",
+ "order": 14,
+ "titleEn": "Die falsche Bestellung",
+ "titleAr": "الطلب الخاطئ",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1021.71,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep14/720.mp4",
+   "bytes": 25143660,
+   "producerVerified": false,
+   "sha256": "148497c4e98a25548c6647e8ae73d8455af7b0e3ce1bc5b8a0b643ecc80ea7bc"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep14/480.mp4",
+   "bytes": 17367465,
+   "producerVerified": false,
+   "sha256": "fe7652ac17c6fa126f31bfa866d2072429bf68570541649c16dedaa1d2fcc576"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep14/240.mp4",
+   "bytes": 13946059,
+   "producerVerified": false,
+   "sha256": "ed87334c2a3d2be7fd40f644b2cab094f3c7db892ec9eeef61f0a454b90f2103"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep14/ep14.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.68
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B2, Folge vierzehn.",
+   "ar": "هذا المستوى المتوسط الثاني، الحلقة الرابعة عشرة.",
+   "start": 8.03,
+   "end": 11.75
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna macht einen Fehler, der Geld kostet. Dreitausendvierhundert Euro.",
+   "ar": "ترتكب آنا خطأً يكلف مالاً. ثلاثة آلاف وأربعمئة يورو.",
+   "start": 12.1,
+   "end": 18.66
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Und sie sagt es am selben Tag. Nicht am nächsten. Am selben.",
+   "ar": "وتقول ذلك في اليوم نفسه. لا في اليوم التالي. في اليوم نفسه.",
+   "start": 19.01,
+   "end": 24.33
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die falsche Bestellung».",
+   "ar": "القصة عنوانها «الطلب الخاطئ».",
+   "start": 24.68,
+   "end": 27.72
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es geht um eine Zahl mit einer Null zu viel, um eine Nacht und um einen Satz, den man leise sagt.",
+   "ar": "الأمر يتعلق برقم فيه صفر زائد، وبليلة، وبجملة تُقال بهدوء.",
+   "start": 28.07,
+   "end": 35.91
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 36.26,
+   "end": 41.58
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 41.93,
+   "end": 47.97
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 48.32,
+   "end": 54.4
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.4,
+   "end": 57.96
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Du bist so still heute.",
+   "ar": "أنتِ صامتة اليوم.",
+   "start": 58.31,
+   "end": 60.19
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Ich habe etwas gemacht.",
+   "ar": "لقد فعلت شيئاً.",
+   "start": 60.54,
+   "end": 62.86
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Was?",
+   "ar": "ماذا؟",
+   "start": 63.21,
+   "end": 64.33
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Ich habe Papier bestellt. Für die Abteilung.",
+   "ar": "طلبت ورقاً. للقسم.",
+   "start": 64.68,
+   "end": 67.72
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 68.07,
+   "end": 69.03
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Zweihundert Packungen. Statt zwanzig.",
+   "ar": "مئتا عبوة. بدل عشرين.",
+   "start": 69.38,
+   "end": 73.02
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Zweihundert?",
+   "ar": "مئتا عبوة؟",
+   "start": 73.37,
+   "end": 74.89
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Eine Null zu viel. Ich habe es erst am Abend gesehen.",
+   "ar": "صفر زائد. لم ألاحظ ذلك إلا في المساء.",
+   "start": 75.24,
+   "end": 79.56
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Wie viel kostet das?",
+   "ar": "كم يكلف ذلك؟",
+   "start": 79.91,
+   "end": 81.87
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Dreitausendvierhundert Euro.",
+   "ar": "ثلاثة آلاف وأربعمئة يورو.",
+   "start": 82.22,
+   "end": 85.1
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Das ist viel Geld.",
+   "ar": "هذا مال كثير.",
+   "start": 85.45,
+   "end": 87.41
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Das ist mehr als mein halbes Gehalt.",
+   "ar": "هذا أكثر من نصف راتبي.",
+   "start": 87.76,
+   "end": 90.84
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Kann man es zurückgeben?",
+   "ar": "هل يمكن إرجاعه؟",
+   "start": 91.19,
+   "end": 93.03
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Nein. Es ist eine Sonderbestellung. Steht im Vertrag.",
+   "ar": "لا. إنه طلب خاص. مكتوب في العقد.",
+   "start": 93.38,
+   "end": 97.3
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Hast du mit jemandem gesprochen?",
+   "ar": "هل تحدثتِ مع أحد؟",
+   "start": 97.65,
+   "end": 99.97
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Mit niemandem. Ich habe die ganze Nacht daran gedacht.",
+   "ar": "مع أحد. فكرت في الأمر طوال الليل.",
+   "start": 100.32,
+   "end": 103.8
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Und was hast du gedacht?",
+   "ar": "وماذا فكرتِ؟",
+   "start": 104.15,
+   "end": 106.11
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Ich hätte die Zahl zweimal lesen müssen.",
+   "ar": "كان يجب أن أقرأ الرقم مرتين.",
+   "start": 106.46,
+   "end": 109.5
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Und weiter?",
+   "ar": "وماذا أيضاً؟",
+   "start": 109.85,
+   "end": 111.01
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich hätte jemanden fragen sollen.",
+   "ar": "كان يجب أن أسأل أحداً.",
+   "start": 111.36,
+   "end": 113.72
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Und weiter?",
+   "ar": "وماذا أيضاً؟",
+   "start": 114.07,
+   "end": 115.23
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Ich hätte nicht so schnell klicken dürfen.",
+   "ar": "ما كان يجب أن أضغط بسرعة هكذا.",
+   "start": 115.58,
+   "end": 118.5
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Du hast drei Sätze gefunden, die mit «hätte» anfangen.",
+   "ar": "وجدتِ ثلاث جمل تبدأ بـ«hätte».",
+   "start": 118.85,
+   "end": 123.37
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Es gibt noch mehr.",
+   "ar": "هناك المزيد.",
+   "start": 123.72,
+   "end": 125.36
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Ich weiß. Aber sie helfen nicht.",
+   "ar": "أعرف. لكنها لا تساعد.",
+   "start": 125.71,
+   "end": 128.75
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Was hilft?",
+   "ar": "وما الذي يساعد؟",
+   "start": 129.1,
+   "end": 130.42
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Sagen. Heute.",
+   "ar": "أن تقوليها. اليوم.",
+   "start": 130.77,
+   "end": 133.69
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Heute?",
+   "ar": "اليوم؟",
+   "start": 134.04,
+   "end": 135.16
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Wenn du wartest, wird es größer. Jeden Tag ein bisschen.",
+   "ar": "إذا انتظرتِ، سيكبر. كل يوم قليلاً.",
+   "start": 135.51,
+   "end": 140.51
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Und wenn sie mich rauswirft?",
+   "ar": "وإذا طردتني؟",
+   "start": 140.86,
+   "end": 142.82
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Sie wird dich nicht rauswerfen. Du hast einen festen Vertrag.",
+   "ar": "لن تطردك. لديك عقد دائم.",
+   "start": 143.17,
+   "end": 147.77
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Einen festen Vertrag kann man auch beenden.",
+   "ar": "العقد الدائم يمكن إنهاؤه أيضاً.",
+   "start": 148.12,
+   "end": 151.16
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Nicht wegen einer Bestellung.",
+   "ar": "ليس بسبب طلب.",
+   "start": 151.51,
+   "end": 153.67
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Wegen dreitausendvierhundert Euro?",
+   "ar": "بسبب ثلاثة آلاف وأربعمئة يورو؟",
+   "start": 154.02,
+   "end": 157.14
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Nein. Wegen einer Zahl, die man meldet.",
+   "ar": "لا. بسبب رقم يُبلَّغ عنه.",
+   "start": 157.49,
+   "end": 160.81
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Ich habe Angst vor ihrem Gesicht.",
+   "ar": "أخاف من وجهها.",
+   "start": 161.16,
+   "end": 163.96
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Ich weiß. Das Gesicht dauert eine Minute. Das Schweigen dauert Monate.",
+   "ar": "أعرف. الوجه يدوم دقيقة. الصمت يدوم شهوراً.",
+   "start": 164.31,
+   "end": 170.43
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنستمع إلى الجمل المهمة مرة أخرى.",
+   "start": 170.78,
+   "end": 175.42
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Anna hat zweihundert Packungen Papier bestellt, statt zwanzig.",
+   "ar": "طلبت آنا مئتي عبوة ورق بدل عشرين.",
+   "start": 175.77,
+   "end": 180.93
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Eine Null zu viel. Dreitausendvierhundert Euro.",
+   "ar": "صفر زائد. ثلاثة آلاف وأربعمئة يورو.",
+   "start": 181.28,
+   "end": 185.96
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Man kann die Bestellung nicht zurückgeben.",
+   "ar": "لا يمكن إرجاع الطلب.",
+   "start": 186.31,
+   "end": 189.11
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ich hätte die Zahl zweimal lesen müssen.",
+   "ar": "كان يجب أن أقرأ الرقم مرتين.",
+   "start": 189.46,
+   "end": 192.54
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Ich hätte jemanden fragen sollen.",
+   "ar": "كان يجب أن أسأل أحداً.",
+   "start": 192.89,
+   "end": 195.45
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "«Die Bestellung» ist das, was man bei einer Firma kauft.",
+   "ar": "«Die Bestellung» هو ما يشتريه المرء من شركة.",
+   "start": 195.8,
+   "end": 200.28
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "«Zurückgeben» heißt: wieder abgeben, was man genommen hat.",
+   "ar": "«Zurückgeben» تعني: أن تعيد ما أخذته.",
+   "start": 200.63,
+   "end": 205.47
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "«Melden» heißt: sagen, dass etwas passiert ist, auch wenn es schlecht ist.",
+   "ar": "«Melden» تعني: أن تقول إن شيئاً حدث، حتى لو كان سيئاً.",
+   "start": 205.82,
+   "end": 211.1
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Das Gesicht dauert eine Minute. Das Schweigen dauert Monate.",
+   "ar": "الوجه يدوم دقيقة. الصمت يدوم شهوراً.",
+   "start": 212.1,
+   "end": 217.86
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Hast du geschlafen?",
+   "ar": "هل نمتِ؟",
+   "start": 218.21,
+   "end": 219.85
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Zwei Stunden. Dann war ich wach.",
+   "ar": "ساعتين. ثم استيقظت.",
+   "start": 220.2,
+   "end": 222.92
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Woran hast du gedacht?",
+   "ar": "فيم فكرتِ؟",
+   "start": 223.27,
+   "end": 225.15
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "An das Geld. Und an das Papier. Zweihundert Packungen.",
+   "ar": "في المال. وفي الورق. مئتا عبوة.",
+   "start": 225.5,
+   "end": 230.1
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Wo sollen die hin?",
+   "ar": "أين ستوضع؟",
+   "start": 230.45,
+   "end": 231.97
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "In den Lagerraum. Der ist jetzt voll. Ganz voll.",
+   "ar": "في المخزن. إنه ممتلئ الآن. ممتلئ تماماً.",
+   "start": 232.32,
+   "end": 236.08
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Wie viel Papier braucht die Abteilung im Jahr?",
+   "ar": "كم يحتاج القسم من الورق في السنة؟",
+   "start": 236.43,
+   "end": 239.95
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Zwanzig Packungen. Vielleicht fünfundzwanzig.",
+   "ar": "عشرين عبوة. ربما خمساً وعشرين.",
+   "start": 240.3,
+   "end": 244.1
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Dann habt ihr Papier für acht Jahre.",
+   "ar": "إذاً لديكم ورق لثماني سنوات.",
+   "start": 244.45,
+   "end": 247.61
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Acht Jahre.",
+   "ar": "ثماني سنوات.",
+   "start": 247.96,
+   "end": 249.4
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Das ist nicht nur ein Fehler. Das ist eine Lebensversorgung.",
+   "ar": "هذا ليس خطأً فقط. هذا تأمين حياة.",
+   "start": 249.75,
+   "end": 254.23
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Es ist nicht lustig.",
+   "ar": "هذا ليس مضحكاً.",
+   "start": 254.58,
+   "end": 256.94
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Es ist ein bisschen lustig.",
+   "ar": "إنه مضحك قليلاً.",
+   "start": 257.29,
+   "end": 259.37
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Ich habe heute Nacht geweint.",
+   "ar": "بكيت الليلة الماضية.",
+   "start": 259.72,
+   "end": 262.12
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Wegen des Geldes?",
+   "ar": "بسبب المال؟",
+   "start": 262.47,
+   "end": 264.07
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Wegen meiner Mutter.",
+   "ar": "بسبب أمي.",
+   "start": 264.42,
+   "end": 266.26
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Was?",
+   "ar": "ماذا؟",
+   "start": 266.61,
+   "end": 267.61
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Sie hat immer gesagt: «Wer einen Fehler macht, ist nicht dumm. Wer ihn versteckt, ist dumm.»",
+   "ar": "كانت تقول دائماً: «من يرتكب خطأً ليس غبياً. ومن يخفيه هو الغبي.»",
+   "start": 267.96,
+   "end": 274.88
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Deine Mutter ist klug.",
+   "ar": "أمك ذكية.",
+   "start": 275.23,
+   "end": 277.35
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Meine Mutter ist achtzig und sagt so etwas am Telefon, als wäre es nichts.",
+   "ar": "أمي في الثمانين وتقول ذلك في الهاتف كأنه لا شيء.",
+   "start": 277.7,
+   "end": 283.06
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 283.41,
+   "end": 284.49
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Ich habe sie heute Morgen angerufen. Um sechs.",
+   "ar": "اتصلت بها هذا الصباح. في السادسة.",
+   "start": 284.84,
+   "end": 288.4
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Um sechs?",
+   "ar": "في السادسة؟",
+   "start": 288.75,
+   "end": 290.11
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Sie war wach. Sie ist immer wach.",
+   "ar": "كانت مستيقظة. إنها دائماً مستيقظة.",
+   "start": 290.46,
+   "end": 293.46
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 293.81,
+   "end": 294.73
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Geh hin, bevor sie es merkt. Und nimm ein Blatt mit.»",
+   "ar": "قالت: «اذهبي قبل أن تلاحظ. وخدي ورقة معك.»",
+   "start": 295.08,
+   "end": 300.52
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Ein Blatt wofür?",
+   "ar": "ورقة لماذا؟",
+   "start": 300.87,
+   "end": 302.59
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Für die Zahlen. Was es kostet. Und was wir tun können.",
+   "ar": "للأرقام. كم يكلف. وما يمكننا فعله.",
+   "start": 302.94,
+   "end": 308.42
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Hast du das Blatt?",
+   "ar": "هل لديك الورقة؟",
+   "start": 308.77,
+   "end": 310.49
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ich habe es dreimal neu geschrieben.",
+   "ar": "كتبتها ثلاث مرات من جديد.",
+   "start": 310.84,
+   "end": 313.8
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Was steht drauf?",
+   "ar": "ماذا عليها؟",
+   "start": 314.15,
+   "end": 315.59
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Erstens: der Fehler. Zweitens: was ich falsch gemacht habe. Drittens: was ich vorschlage.",
+   "ar": "أولاً: الخطأ. ثانياً: ما أخطأت فيه. ثالثاً: ما أقترحه.",
+   "start": 315.94,
+   "end": 324.1
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und was schlägst du vor?",
+   "ar": "وماذا تقترحين؟",
+   "start": 324.45,
+   "end": 326.69
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Wir rufen die Firma an. Vielleicht können wir die Hälfte stornieren.",
+   "ar": "نتصل بالشركة. ربما نستطيع إلغاء النصف.",
+   "start": 327.04,
+   "end": 331.36
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Und wenn nicht?",
+   "ar": "وإذا لم يمكن؟",
+   "start": 331.71,
+   "end": 333.11
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Dann zahle ich den Rest. In Raten.",
+   "ar": "حينها أدفع الباقي. على أقساط.",
+   "start": 333.46,
+   "end": 336.86
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Du würdest das zahlen?",
+   "ar": "هل ستدفعين ذلك؟",
+   "start": 337.21,
+   "end": 339.37
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Ich habe es bestellt.",
+   "ar": "أنا من طلبته.",
+   "start": 339.72,
+   "end": 341.4
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Das wird sie beeindrucken.",
+   "ar": "هذا سيؤثر فيها.",
+   "start": 341.75,
+   "end": 343.43
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ich will sie nicht beeindrucken. Ich will schlafen können.",
+   "ar": "لا أريد أن أؤثر فيها. أريد أن أستطيع النوم.",
+   "start": 343.78,
+   "end": 347.58
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 347.93,
+   "end": 352.57
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Anna hat zwei Stunden geschlafen.",
+   "ar": "نمت آنا ساعتين.",
+   "start": 352.92,
+   "end": 356.04
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Im Lagerraum ist Platz für acht Jahre Papier.",
+   "ar": "في المخزن مكان لورق ثماني سنوات.",
+   "start": 356.39,
+   "end": 360.43
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ihre Mutter sagt: Wer einen Fehler versteckt, ist dumm.",
+   "ar": "تقول أمها: من يخفي خطأً هو الغبي.",
+   "start": 360.78,
+   "end": 365.46
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Anna hat ein Blatt mit drei Punkten geschrieben.",
+   "ar": "كتبت آنا ورقة بثلاث نقاط.",
+   "start": 365.81,
+   "end": 369.65
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Sie will die Hälfte stornieren und den Rest in Raten zahlen.",
+   "ar": "تريد إلغاء النصف ودفع الباقي على أقساط.",
+   "start": 370.0,
+   "end": 374.36
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "«Verstecken» heißt: etwas so tun, dass es niemand sieht.",
+   "ar": "«Verstecken» تعني: أن تفعل شيئاً بحيث لا يراه أحد.",
+   "start": 374.71,
+   "end": 379.23
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "«Stornieren» heißt: eine Bestellung rückgängig machen.",
+   "ar": "«Stornieren» تعني: أن تلغي طلباً.",
+   "start": 379.58,
+   "end": 383.42
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "«In Raten zahlen» heißt: in kleinen Teilen zahlen, über Monate.",
+   "ar": "«In Raten zahlen» تعني: أن تدفع مبالغ صغيرة على أشهر.",
+   "start": 383.77,
+   "end": 388.89
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich will schlafen können.",
+   "ar": "أريد أن أستطيع النوم.",
+   "start": 389.89,
+   "end": 392.13
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und? Hast du es gesagt?",
+   "ar": "وماذا؟ هل قلتها؟",
+   "start": 392.48,
+   "end": 394.88
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Um zehn. Ich bin reingegangen und habe die Tür geschlossen.",
+   "ar": "في العاشرة. دخلت وأغلقت الباب.",
+   "start": 395.23,
+   "end": 399.71
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 400.06,
+   "end": 401.06
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Ich muss Ihnen etwas sagen. Ich habe einen Fehler gemacht.»",
+   "ar": "قلت: «يجب أن أخبرك بشيء. لقد ارتكبت خطأً.»",
+   "start": 401.41,
+   "end": 406.93
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und sie?",
+   "ar": "وهي؟",
+   "start": 407.28,
+   "end": 408.4
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Sie hat den Stift hingelegt. Das macht sie nur, wenn es wichtig ist.",
+   "ar": "وضعت القلم. لا تفعل ذلك إلا عندما يكون الأمر مهماً.",
+   "start": 408.75,
+   "end": 413.51
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 413.86,
+   "end": 415.14
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Ich habe die Bestellung erklärt. Und die Zahl. Und das Blatt hingelegt.",
+   "ar": "شرحت الطلب. والرقم. ووضعت الورقة.",
+   "start": 415.49,
+   "end": 421.13
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Was hat sie gesagt?",
+   "ar": "وماذا قالت؟",
+   "start": 421.48,
+   "end": 423.12
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Sie hat lange nichts gesagt. Sie hat das Blatt gelesen. Zweimal.",
+   "ar": "لم تقل شيئاً طويلاً. قرأت الورقة. مرتين.",
+   "start": 423.47,
+   "end": 428.79
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 429.14,
+   "end": 430.38
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Dann hat sie gesagt: «Dreitausendvierhundert Euro.»",
+   "ar": "ثم قالت: «ثلاثة آلاف وأربعمئة يورو.»",
+   "start": 430.73,
+   "end": 434.81
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Nur das?",
+   "ar": "فقط ذلك؟",
+   "start": 435.16,
+   "end": 436.48
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Nur das. Und dann: «Wie viele Packungen haben wir im Lager?»",
+   "ar": "فقط ذلك. ثم: «كم عبوة لدينا في المخزن؟»",
+   "start": 436.83,
+   "end": 441.67
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 442.02,
+   "end": 442.94
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Zwanzig. Und jetzt zweihundertzwanzig.»",
+   "ar": "قلت: «عشرون. والآن مئتان وعشرون.»",
+   "start": 443.29,
+   "end": 448.17
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Hat sie gelacht?",
+   "ar": "هل ضحكت؟",
+   "start": 448.52,
+   "end": 449.92
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Sie hat die Augen geschlossen. Drei Sekunden.",
+   "ar": "أغمضت عينيها. ثلاث ثوانٍ.",
+   "start": 450.27,
+   "end": 454.35
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "وبعدها؟",
+   "start": 454.7,
+   "end": 455.74
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Dann hat sie gesagt: «Rufen Sie die Firma an. Sofort.»",
+   "ar": "ثم قالت: «اتصلي بالشركة. فوراً.»",
+   "start": 456.09,
+   "end": 460.45
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Und die Firma?",
+   "ar": "والشركة؟",
+   "start": 460.8,
+   "end": 462.12
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Wir konnten hundert Packungen stornieren. Die anderen hundert sind unterwegs.",
+   "ar": "استطعنا إلغاء مئة عبوة. المئة الأخرى في الطريق.",
+   "start": 462.47,
+   "end": 467.75
+  },
+  {
+   "n": 130,
+   "speaker": "Jonas",
+   "en": "Also siebzehnhundert Euro.",
+   "ar": "إذاً ألف وسبعمئة يورو.",
+   "start": 468.1,
+   "end": 470.46
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Siebzehnhundert. Und ich zahle sie.",
+   "ar": "ألف وسبعمئة. وأنا أدفعها.",
+   "start": 470.81,
+   "end": 473.85
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Und Frau Reuter?",
+   "ar": "والسيدة رويتر؟",
+   "start": 474.2,
+   "end": 476.04
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Nein. Die Abteilung zahlt die Hälfte. Sie die andere.»",
+   "ar": "قالت: «لا. القسم يدفع النصف. وأنتِ النصف الآخر.»",
+   "start": 476.39,
+   "end": 482.67
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 483.02,
+   "end": 484.06
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Weil sie es auch hätte prüfen können. Sie hat es gesagt: «Ich habe unterschrieben, ohne zu lesen.»",
+   "ar": "لأنها كانت تستطيع التحقق أيضاً. قالت: «وقعت دون أن أقرأ.»",
+   "start": 484.41,
+   "end": 491.37
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Das ist eine gute Chefin.",
+   "ar": "هذه مديرة جيدة.",
+   "start": 491.72,
+   "end": 493.92
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Das ist eine gerechte Chefin.",
+   "ar": "هذه مديرة عادلة.",
+   "start": 494.27,
+   "end": 496.95
+  },
+  {
+   "n": 138,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنتِ؟",
+   "start": 497.3,
+   "end": 498.38
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Ich habe gezittert, als ich rausging. Aber ich bin rausgegangen.",
+   "ar": "ارتجفت عندما خرجت. لكنني خرجت.",
+   "start": 498.73,
+   "end": 503.29
+  },
+  {
+   "n": 140,
+   "speaker": "Jonas",
+   "en": "Was hat sie am Ende gesagt?",
+   "ar": "وماذا قالت في النهاية؟",
+   "start": 503.64,
+   "end": 505.96
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Danke, dass Sie es heute gesagt haben.»",
+   "ar": "قالت: «شكراً لأنك قلتِ ذلك اليوم.»",
+   "start": 506.31,
+   "end": 510.67
+  },
+  {
+   "n": 142,
+   "speaker": "Jonas",
+   "en": "Das ist der Satz.",
+   "ar": "هذه هي الجملة.",
+   "start": 511.02,
+   "end": 513.34
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Ich hätte es früher sagen sollen.»",
+   "ar": "قلت: «كان يجب أن أقولها أبكر.»",
+   "start": 513.69,
+   "end": 517.37
+  },
+  {
+   "n": 144,
+   "speaker": "Jonas",
+   "en": "Und sie?",
+   "ar": "وهي؟",
+   "start": 517.72,
+   "end": 518.96
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Sie haben es vor mir gesagt. Das ist früh genug.»",
+   "ar": "قالت: «لقد قلتِها قبلي. هذا مبكر بما يكفي.»",
+   "start": 519.31,
+   "end": 523.75
+  },
+  {
+   "n": 146,
+   "speaker": "Jonas",
+   "en": "Wie fühlst du dich?",
+   "ar": "وكيف تشعرين؟",
+   "start": 524.1,
+   "end": 525.62
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Leicht. Und dumm. Und ein bisschen stolz.",
+   "ar": "خفيفة. وغبية. وفخورة قليلاً.",
+   "start": 525.97,
+   "end": 530.65
+  },
+  {
+   "n": 148,
+   "speaker": "Jonas",
+   "en": "Sag den Satz.",
+   "ar": "قولي الجملة.",
+   "start": 531.0,
+   "end": 532.88
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Der Fehler war groß. Das Schweigen wäre größer gewesen.",
+   "ar": "كان الخطأ كبيراً. وكان الصمت سيكون أكبر.",
+   "start": 533.23,
+   "end": 538.15
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 538.5,
+   "end": 542.86
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Anna hat es um zehn gesagt, am selben Tag.",
+   "ar": "قالتها آنا في العاشرة، في اليوم نفسه.",
+   "start": 543.21,
+   "end": 547.01
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Frau Reuter hat das Blatt zweimal gelesen.",
+   "ar": "قرأت السيدة رويتر الورقة مرتين.",
+   "start": 547.36,
+   "end": 551.28
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Hundert Packungen konnten storniert werden.",
+   "ar": "أمكن إلغاء مئة عبوة.",
+   "start": 551.63,
+   "end": 554.99
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Die Abteilung zahlt die Hälfte, Anna die andere.",
+   "ar": "القسم يدفع النصف، وآنا النصف الآخر.",
+   "start": 555.34,
+   "end": 559.74
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie es heute gesagt haben.",
+   "ar": "شكراً لأنك قلتِ ذلك اليوم.",
+   "start": 560.09,
+   "end": 562.61
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "«Gerecht» heißt: für alle gleich und fair.",
+   "ar": "«Gerecht» تعني: للجميع بالتساوي وبإنصاف.",
+   "start": 562.96,
+   "end": 566.72
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "«Die Rate» ist ein kleiner Teil einer großen Summe.",
+   "ar": "«Die Rate» هو جزء صغير من مبلغ كبير.",
+   "start": 567.07,
+   "end": 571.47
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "«Unterschreiben» heißt: seinen Namen unter ein Papier schreiben.",
+   "ar": "«Unterschreiben» تعني: أن تكتب اسمك تحت ورقة.",
+   "start": 571.82,
+   "end": 576.22
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Der Fehler war groß. Das Schweigen wäre größer gewesen.",
+   "ar": "كان الخطأ كبيراً. وكان الصمت سيكون أكبر.",
+   "start": 577.22,
+   "end": 581.74
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "والآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 582.09,
+   "end": 586.53
+  },
+  {
+   "n": 161,
+   "speaker": "Jonas",
+   "en": "Was hat Anna bestellt?",
+   "ar": "ماذا طلبت آنا؟",
+   "start": 586.88,
+   "end": 589.24
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Zweihundert Packungen Papier, statt zwanzig.",
+   "ar": "مئتي عبوة ورق بدل عشرين.",
+   "start": 589.59,
+   "end": 593.35
+  },
+  {
+   "n": 163,
+   "speaker": "Jonas",
+   "en": "Wie viel kostet das?",
+   "ar": "كم يكلف ذلك؟",
+   "start": 593.7,
+   "end": 595.78
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Dreitausendvierhundert Euro.",
+   "ar": "ثلاثة آلاف وأربعمئة يورو.",
+   "start": 596.13,
+   "end": 598.93
+  },
+  {
+   "n": 165,
+   "speaker": "Jonas",
+   "en": "Wann hat sie es gesagt?",
+   "ar": "ومتى قالت ذلك؟",
+   "start": 599.28,
+   "end": 601.48
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Am selben Tag, um zehn.",
+   "ar": "في اليوم نفسه، في العاشرة.",
+   "start": 601.83,
+   "end": 604.47
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 604.82,
+   "end": 607.34
+  },
+  {
+   "n": 168,
+   "speaker": "Jonas",
+   "en": "Was hat Anna bestellt?",
+   "ar": "ماذا طلبت آنا؟",
+   "start": 607.69,
+   "end": 609.85
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Zweihundert Packungen Papier, statt zwanzig.",
+   "ar": "مئتي عبوة ورق بدل عشرين.",
+   "start": 610.2,
+   "end": 614.2
+  },
+  {
+   "n": 170,
+   "speaker": "Jonas",
+   "en": "Wie viel kostet das?",
+   "ar": "كم يكلف ذلك؟",
+   "start": 614.55,
+   "end": 616.51
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Dreitausendvierhundert Euro.",
+   "ar": "ثلاثة آلاف وأربعمئة يورو.",
+   "start": 616.86,
+   "end": 619.82
+  },
+  {
+   "n": 172,
+   "speaker": "Jonas",
+   "en": "Wann hat sie es gesagt?",
+   "ar": "ومتى قالت ذلك؟",
+   "start": 620.17,
+   "end": 622.09
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Am selben Tag, um zehn.",
+   "ar": "في اليوم نفسه، في العاشرة.",
+   "start": 622.44,
+   "end": 625.12
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 625.47,
+   "end": 630.99
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Wie viele Packungen hat sie zu viel bestellt? Ihre Runde.",
+   "ar": "كم عبوة زائدة طلبت؟ دوركم.",
+   "start": 631.34,
+   "end": 635.94
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Einhundertachtzig. Sie hat jetzt zweihundertzwanzig.",
+   "ar": "مئة وثمانون. لديها الآن مئتان وعشرون.",
+   "start": 641.62,
+   "end": 645.7
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Was steht auf ihrem Blatt? Ihre Runde.",
+   "ar": "وماذا على ورقتها؟ دوركم.",
+   "start": 646.05,
+   "end": 649.45
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Der Fehler, was sie falsch gemacht hat, und ihr Vorschlag.",
+   "ar": "الخطأ، وما أخطأت فيه، واقتراحها.",
+   "start": 655.13,
+   "end": 659.97
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Wie viele Packungen konnten storniert werden? Ihre Runde.",
+   "ar": "كم عبوة أمكن إلغاؤها؟ دوركم.",
+   "start": 660.32,
+   "end": 664.6
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Einhundert.",
+   "ar": "مئة.",
+   "start": 670.28,
+   "end": 671.84
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Wer zahlt die anderen? Ihre Runde.",
+   "ar": "ومن يدفع البقية؟ دوركم.",
+   "start": 672.19,
+   "end": 675.39
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Die Abteilung und Anna, je die Hälfte.",
+   "ar": "القسم وآنا، كل منهما النصف.",
+   "start": 676.39,
+   "end": 679.75
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: der Konjunktiv für die Vergangenheit. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: صيغة الشرط في الماضي. استمعوا إلى الأمثلة.",
+   "start": 680.1,
+   "end": 685.5
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Ich hätte die Zahl zweimal lesen müssen.",
+   "ar": "كان يجب أن أقرأ الرقم مرتين.",
+   "start": 685.85,
+   "end": 689.13
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Ich hätte jemanden fragen sollen.",
+   "ar": "كان يجب أن أسأل أحداً.",
+   "start": 689.48,
+   "end": 691.96
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Ich hätte es früher sagen können.",
+   "ar": "كان يمكنني أن أقولها أبكر.",
+   "start": 692.31,
+   "end": 694.67
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Das Schweigen wäre größer gewesen.",
+   "ar": "كان الصمت سيكون أكبر.",
+   "start": 695.02,
+   "end": 697.62
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "So spricht man über das, was man nicht gemacht hat: hätte plus Partizip plus müssen.",
+   "ar": "هكذا يتحدث المرء عما لم يفعله: «hätte» مع اسم المفعول و«müssen».",
+   "start": 697.97,
+   "end": 705.09
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Mit «sollen» ist es ein Rat, mit «müssen» eine Pflicht, mit «können» eine Möglichkeit.",
+   "ar": "مع «sollen» يكون نصيحة، ومع «müssen» واجباً، ومع «können» إمكانية.",
+   "start": 705.44,
+   "end": 713.12
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich hätte es früher sagen sollen.",
+   "ar": "ومرة أخرى: كان يجب أن أقولها أبكر.",
+   "start": 714.12,
+   "end": 718.4
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 718.75,
+   "end": 723.39
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Ich habe zweihundert Packungen bestellt.",
+   "ar": "طلبت مئتي عبوة.",
+   "start": 723.74,
+   "end": 726.5
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Eine Null zu viel.",
+   "ar": "صفر زائد.",
+   "start": 726.85,
+   "end": 728.93
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Ich hätte die Zahl zweimal lesen müssen.",
+   "ar": "كان يجب أن أقرأ الرقم مرتين.",
+   "start": 729.28,
+   "end": 732.6
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Ich hätte jemanden fragen sollen.",
+   "ar": "كان يجب أن أسأل أحداً.",
+   "start": 732.95,
+   "end": 735.43
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Ich habe es am selben Tag gesagt.",
+   "ar": "قلتها في اليوم نفسه.",
+   "start": 735.78,
+   "end": 738.26
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie es heute gesagt haben.",
+   "ar": "شكراً لأنك قلتِ ذلك اليوم.",
+   "start": 738.61,
+   "end": 741.37
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Das Schweigen wäre größer gewesen.",
+   "ar": "كان الصمت سيكون أكبر.",
+   "start": 741.72,
+   "end": 744.52
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Ich will schlafen können.",
+   "ar": "أريد أن أستطيع النوم.",
+   "start": 745.52,
+   "end": 747.8
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über einen Fehler, den man meldet.",
+   "ar": "التمرين الأخير: ست جمل عن خطأ يُبلَّغ عنه.",
+   "start": 748.15,
+   "end": 753.11
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Ich habe einen Fehler gemacht, und ich sage es sofort.",
+   "ar": "ارتكبت خطأً، وأقوله فوراً.",
+   "start": 753.46,
+   "end": 757.38
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Ich hätte besser aufpassen müssen.",
+   "ar": "كان يجب أن أنتبه أكثر.",
+   "start": 757.73,
+   "end": 760.01
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Es kostet Geld, und ich weiß, wie viel.",
+   "ar": "إنه يكلف مالاً، وأعرف كم.",
+   "start": 760.36,
+   "end": 763.88
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Ich habe einen Vorschlag, wie wir es reparieren.",
+   "ar": "لديّ اقتراح كيف نصلحه.",
+   "start": 764.23,
+   "end": 767.43
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Ich verstecke es nicht und ich warte nicht.",
+   "ar": "لا أخفيه ولا أنتظر.",
+   "start": 767.78,
+   "end": 771.38
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Ich will es sagen, bevor es jemand anders merkt.",
+   "ar": "أريد أن أقوله قبل أن يلاحظه أحد آخر.",
+   "start": 771.73,
+   "end": 774.85
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 775.2,
+   "end": 781.08
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich habe zweihundert Packungen bestellt.",
+   "ar": "الجملة الأولى: طلبت مئتي عبوة.",
+   "start": 781.43,
+   "end": 785.59
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe zweihundert Packungen bestellt. Ihre Runde.",
+   "ar": "ومرة أخرى: طلبت مئتي عبوة. دوركم.",
+   "start": 785.94,
+   "end": 791.58
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Eine Null zu viel.",
+   "ar": "الجملة الثانية: صفر زائد.",
+   "start": 797.26,
+   "end": 800.66
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Noch einmal: Eine Null zu viel. Ihre Runde.",
+   "ar": "ومرة أخرى: صفر زائد. دوركم.",
+   "start": 801.01,
+   "end": 805.33
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich hätte die Zahl zweimal lesen müssen.",
+   "ar": "الجملة الثالثة: كان يجب أن أقرأ الرقم مرتين.",
+   "start": 811.01,
+   "end": 815.25
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich hätte die Zahl zweimal lesen müssen. Ihre Runde.",
+   "ar": "ومرة أخرى: كان يجب أن أقرأ الرقم مرتين. دوركم.",
+   "start": 815.6,
+   "end": 821.4
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich hätte jemanden fragen sollen.",
+   "ar": "الجملة الرابعة: كان يجب أن أسأل أحداً.",
+   "start": 827.08,
+   "end": 831.04
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich hätte jemanden fragen sollen. Ihre Runde.",
+   "ar": "ومرة أخرى: كان يجب أن أسأل أحداً. دوركم.",
+   "start": 831.39,
+   "end": 836.87
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich habe es am selben Tag gesagt.",
+   "ar": "الجملة الخامسة: قلتها في اليوم نفسه.",
+   "start": 842.55,
+   "end": 846.51
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe es am selben Tag gesagt. Ihre Runde.",
+   "ar": "ومرة أخرى: قلتها في اليوم نفسه. دوركم.",
+   "start": 846.86,
+   "end": 852.18
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Hundert Packungen konnten storniert werden.",
+   "ar": "الجملة السادسة: أمكن إلغاء مئة عبوة.",
+   "start": 857.86,
+   "end": 862.1
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Noch einmal: Hundert Packungen konnten storniert werden. Ihre Runde.",
+   "ar": "ومرة أخرى: أمكن إلغاء مئة عبوة. دوركم.",
+   "start": 862.45,
+   "end": 868.21
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Die Abteilung zahlt die Hälfte.",
+   "ar": "الجملة السابعة: القسم يدفع النصف.",
+   "start": 873.89,
+   "end": 877.73
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Abteilung zahlt die Hälfte. Ihre Runde.",
+   "ar": "ومرة أخرى: القسم يدفع النصف. دوركم.",
+   "start": 878.08,
+   "end": 882.76
+  },
+  {
+   "n": 222,
+   "speaker": "Anna",
+   "en": "Nummer acht. Danke, dass Sie es heute gesagt haben.",
+   "ar": "الجملة الثامنة: شكراً لأنك قلتِ ذلك اليوم.",
+   "start": 888.44,
+   "end": 892.16
+  },
+  {
+   "n": 223,
+   "speaker": "Anna",
+   "en": "Noch einmal: Danke, dass Sie es heute gesagt haben. Ihre Runde.",
+   "ar": "ومرة أخرى: شكراً لأنك قلتِ ذلك اليوم. دوركم.",
+   "start": 892.51,
+   "end": 897.23
+  },
+  {
+   "n": 224,
+   "speaker": "Anna",
+   "en": "Nummer neun. Das Schweigen wäre größer gewesen.",
+   "ar": "الجملة التاسعة: كان الصمت سيكون أكبر.",
+   "start": 902.91,
+   "end": 907.35
+  },
+  {
+   "n": 225,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das Schweigen wäre größer gewesen. Ihre Runde.",
+   "ar": "ومرة أخرى: كان الصمت سيكون أكبر. دوركم.",
+   "start": 907.7,
+   "end": 913.62
+  },
+  {
+   "n": 226,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich will schlafen können.",
+   "ar": "الجملة العاشرة: أريد أن أستطيع النوم.",
+   "start": 919.3,
+   "end": 922.58
+  },
+  {
+   "n": 227,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich will schlafen können. Ihre Runde.",
+   "ar": "ومرة أخرى: أريد أن أستطيع النوم. دوركم.",
+   "start": 923.58,
+   "end": 928.26
+  },
+  {
+   "n": 228,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 933.94,
+   "end": 936.58
+  },
+  {
+   "n": 229,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze darüber, wie man einen Fehler meldet.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن كيف يبلّغ المرء عن خطأ.",
+   "start": 936.93,
+   "end": 942.93
+  },
+  {
+   "n": 230,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «hätte» und dem Partizip.",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«hätte» واسم المفعول.",
+   "start": 943.28,
+   "end": 949.36
+  },
+  {
+   "n": 231,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Ich habe einen Fehler gemacht, und ich sage es sofort» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «ارتكبت خطأً، وأقوله فوراً» بصوت عالٍ.",
+   "start": 949.71,
+   "end": 957.79
+  },
+  {
+   "n": 232,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 958.14,
+   "end": 964.06
+  },
+  {
+   "n": 233,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 964.41,
+   "end": 969.01
+  },
+  {
+   "n": 234,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 969.36,
+   "end": 974.2
+  },
+  {
+   "n": 235,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge bewirbt sich Anna auf eine neue Stelle in derselben Firma, und sie zögert bis zur letzten Minute.",
+   "ar": "في الحلقة القادمة تتقدم آنا لوظيفة جديدة في الشركة نفسها، وتتردد حتى اللحظة الأخيرة.",
+   "start": 974.55,
+   "end": 982.55
+  },
+  {
+   "n": 236,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 982.9,
+   "end": 988.06
+  },
+  {
+   "n": 237,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 988.41,
+   "end": 994.25
+  },
+  {
+   "n": 238,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 994.6,
+   "end": 999.4
+  },
+  {
+   "n": 239,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الثاني.",
+   "start": 999.75,
+   "end": 1004.23
+  },
+  {
+   "n": 240,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 1004.58,
+   "end": 1008.5
+  },
+  {
+   "n": 241,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 1008.85,
+   "end": 1014.29
+  },
+  {
+   "n": 242,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1014.64,
+   "end": 1018.4
+  },
+  {
+   "n": 243,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 1018.75,
+   "end": 1021.71
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 243,
+  "ver": "9740635a",
+  "prefix": "de-b2-ep14"
+ }
+}

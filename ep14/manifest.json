@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep14",
+ "order": 14,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die falsche Bestellung",
+ "titleAr": "الطلب الخاطئ",
+ "durationSeconds": 1021.71,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25143660,
+   "sha256": "148497c4e98a25548c6647e8ae73d8455af7b0e3ce1bc5b8a0b643ecc80ea7bc"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17367465,
+   "sha256": "fe7652ac17c6fa126f31bfa866d2072429bf68570541649c16dedaa1d2fcc576"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13946059,
+   "sha256": "ed87334c2a3d2be7fd40f644b2cab094f3c7db892ec9eeef61f0a454b90f2103"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 243,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 243,
+  "ver": "9740635a",
+  "prefix": "de-b2-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 21383,
+ "arVttSha256": "2a9f5175736954c396eafa695d90437a36244ea5a14e37b3f29c6b72e2c4bb5f",
+ "arabicLatinLines": []
+}
