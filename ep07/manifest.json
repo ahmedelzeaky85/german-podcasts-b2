@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep07",
+ "order": 7,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Der kranke Tag",
+ "titleAr": "يوم المرض",
+ "durationSeconds": 937.86,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22583944,
+   "sha256": "5cf4c8a9db9cf474f1bc8c4ffa6c81037e31f4128a764ee3b1abaec601b536ab"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15600254,
+   "sha256": "94bbe64a5f4384c091d5d93cfd7355af0865b6edd2873140ea2f4ee0cf4791a8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12611769,
+   "sha256": "39458476fb312ef36fb95ebdea8371b36fefc3d1b4eaf3775225343dca851046"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 218,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 218,
+  "ver": "2828cbf2",
+  "prefix": "de-b2-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 19931,
+ "arVttSha256": "d1bf3dabfa9b959b258381cac5c87eb10fa629e9dd80ebdf64f425dc8ed869ff",
+ "arabicLatinLines": []
+}
