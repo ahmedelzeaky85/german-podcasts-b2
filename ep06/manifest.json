@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep06",
+ "order": 6,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Das Projekt",
+ "titleAr": "المشروع",
+ "durationSeconds": 1004.71,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24115959,
+   "sha256": "37718b606ed2e9e3343d2759ff9a2f493c4933d23f5fc61ab3ec985751e080f9"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16814994,
+   "sha256": "4bb6557a4386de1348a86746eac58b2e4d89db64ac8b75f8ee3b03f2fee91145"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13662155,
+   "sha256": "aeac8fad0c21e871064d0d3d049a149b4daeb9d6c2b2088331fdb6139a96d9d3"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 221,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 221,
+  "ver": "5bf8925c",
+  "prefix": "de-b2-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 20715,
+ "arVttSha256": "77191068a0443e64d4b848f8041f3826b990fef1e45b7aa1a7fce7f635d45932",
+ "arabicLatinLines": []
+}
