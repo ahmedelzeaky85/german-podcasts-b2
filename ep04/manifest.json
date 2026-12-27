@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep04",
+ "order": 4,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die Kollegin",
+ "titleAr": "الزميلة",
+ "durationSeconds": 952.94,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22766413,
+   "sha256": "5da9dd7911a3377f378e10acf711de89631d31782e05dba1081492ef1e2b81b1"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15860631,
+   "sha256": "7daf753e584f87d49c2745e9b3c75b2d432ec5a2945b6b3b9d3dd6740fe9ed5a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12865195,
+   "sha256": "aa92552df12c0946c43efe85d72fae1c1dbdfc3710746cf25f6ff0dd992ca3a1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 222,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 222,
+  "ver": "e2ca302e",
+  "prefix": "de-b2-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 20214,
+ "arVttSha256": "b3cabad9603139c15f366cc961ecb7584fe96c198d03459b585fab15b0a3b201",
+ "arabicLatinLines": []
+}
