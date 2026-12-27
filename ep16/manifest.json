@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep16",
+ "order": 16,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die ungeliebte Aufgabe",
+ "titleAr": "المهمة غير المحبوبة",
+ "durationSeconds": 1051.59,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25719660,
+   "sha256": "d081f19836aade379589eafbaa0be28a814d209aa679e45182273053ce04ab00"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17842339,
+   "sha256": "4ea9fe738d1fff90fe6951afe92785276e7ccc0f215832177db13948284e3888"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14424985,
+   "sha256": "b862d590ef9f663867abe89213091fa0ba6c3a40805dcc46d3a4c83585df8a22"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 239,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 239,
+  "ver": "8576ed6a",
+  "prefix": "de-b2-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 21765,
+ "arVttSha256": "724bafd0765779dd354600cd23d9641a3d1afa5b9127b2899f0bbda3777a3a2a",
+ "arabicLatinLines": []
+}
