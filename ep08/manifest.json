@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep08",
+ "order": 8,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Über Geld",
+ "titleAr": "عن المال",
+ "durationSeconds": 953.91,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22720551,
+   "sha256": "44bc47c0f5457f2d299ed69c3c0401ac9bfefd58e6770bc85fd001b4b47f12dd"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15900606,
+   "sha256": "b3ca98fa0cfbc3190a4b20f5e8500d6b4e76776042922351d2328a7f9eacdbc1"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12922811,
+   "sha256": "f0130b4a7a649a7b3ef039e367e5727c1e736b87817fbb85c5964eebc4a3348f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 209,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 209,
+  "ver": "c3377c75",
+  "prefix": "de-b2-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 19714,
+ "arVttSha256": "9f5e8797016d1e71dfabc844889ea62cf24dc622c64bc6a183aa0fa4fdfdf8ee",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,1706 @@
+{
+ "id": "de-b2-ep08",
+ "kind": "podcast",
+ "level": "B2",
+ "order": 8,
+ "titleEn": "Über Geld",
+ "titleAr": "عن المال",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 953.91,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B2, Folge acht.",
+   "ar": "هذا المستوى المتوسط الثاني، الحلقة الثامنة.",
+   "start": 7.31,
+   "end": 11.11
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Die Abteilung hat dreitausend Euro. Und zwölf Menschen mit zwölf Meinungen.",
+   "ar": "لدى القسم ثلاثة آلاف يورو. واثنا عشر شخصاً باثنتي عشرة رأياً.",
+   "start": 11.46,
+   "end": 17.86
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Anna muss zum ersten Mal vor allen über Geld sprechen. Vor Menschen, die länger dort sind als sie.",
+   "ar": "على آنا أن تتحدث لأول مرة أمام الجميع عن المال. أمام أشخاص موجودين هناك أطول منها.",
+   "start": 18.21,
+   "end": 25.49
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Über Geld».",
+   "ar": "القصة عنوانها «عن المال».",
+   "start": 25.84,
+   "end": 28.68
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Sie hat drei Minuten. Und einen Satz, den sie nicht sagen wollte.",
+   "ar": "لديها ثلاث دقائق. وجملة لم ترد أن تقولها.",
+   "start": 29.03,
+   "end": 33.83
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 34.18,
+   "end": 39.82
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.17,
+   "end": 46.25
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 46.6,
+   "end": 52.24
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 53.24,
+   "end": 55.8
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Und? Was war heute?",
+   "ar": "وماذا؟ ماذا كان اليوم؟",
+   "start": 56.15,
+   "end": 58.23
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Frau Reuter hat gesagt: «Sie haben doch das Projekt gemacht. Erklären Sie den Leuten, wofür das Geld gut ist.»",
+   "ar": "قالت السيدة رويتر: «لقد أنجزتِ المشروع. اشرحي للناس فيما يُصرف المال.»",
+   "start": 58.58,
+   "end": 66.86
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Welches Geld?",
+   "ar": "أي مال؟",
+   "start": 67.21,
+   "end": 68.81
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Dreitausend Euro. Für die Abteilung. Jeder darf einen Vorschlag machen.",
+   "ar": "ثلاثة آلاف يورو. للقسم. لكل واحد أن يقدّم اقتراحاً.",
+   "start": 69.16,
+   "end": 75.84
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und du sollst deinen erklären?",
+   "ar": "وأنت يجب أن تشرحي اقتراحك؟",
+   "start": 76.19,
+   "end": 78.75
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Ich soll erklären, warum wir das Geld für die Ablage brauchen und nicht für etwas Schöneres.",
+   "ar": "يجب أن أشرح لماذا نحتاج المال للملفات، لا لشيء أجمل.",
+   "start": 79.1,
+   "end": 85.58
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Was ist das Schönere?",
+   "ar": "وما هو الأجمل؟",
+   "start": 85.93,
+   "end": 87.73
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Eine neue Kaffeemaschine. Ein Sofa für die Pause. Ein Ausflug.",
+   "ar": "آلة قهوة جديدة. أريكة للاستراحة. رحلة.",
+   "start": 88.08,
+   "end": 93.84
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Und was willst du?",
+   "ar": "وماذا تريدين؟",
+   "start": 94.19,
+   "end": 96.07
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Ein Programm, das die Ablage automatisch ordnet. Zweitausendvierhundert Euro.",
+   "ar": "برنامجاً يرتب الملفات تلقائياً. ألفان وأربعمئة يورو.",
+   "start": 96.42,
+   "end": 103.02
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Und der Rest?",
+   "ar": "والباقي؟",
+   "start": 103.37,
+   "end": 104.69
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Sechshundert für eine Schulung. Für alle, die es benutzen.",
+   "ar": "ستمئة لدورة تدريبية. لكل من سيستخدمه.",
+   "start": 105.04,
+   "end": 109.12
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Das klingt nicht nach Spaß.",
+   "ar": "هذا لا يبدو ممتعاً.",
+   "start": 109.47,
+   "end": 111.63
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Es ist auch kein Spaß. Es sind zwanzig Minuten pro Tag, die niemand mehr sucht.",
+   "ar": "إنه ليس متعة أيضاً. إنها عشرون دقيقة يومياً لا يبحث فيها أحد بعد الآن.",
+   "start": 111.98,
+   "end": 117.78
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Und wie viele Leute sind dafür?",
+   "ar": "وكم شخصاً يؤيد ذلك؟",
+   "start": 118.13,
+   "end": 120.81
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Zwei. Vielleicht drei. Der Rest will die Kaffeemaschine.",
+   "ar": "اثنان. ربما ثلاثة. الباقون يريدون آلة القهوة.",
+   "start": 121.16,
+   "end": 125.76
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Dann wirst du verlieren.",
+   "ar": "إذاً ستخسرين.",
+   "start": 126.11,
+   "end": 128.11
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Vielleicht. Aber ich werde nicht schweigen.",
+   "ar": "ربما. لكنني لن أصمت.",
+   "start": 128.46,
+   "end": 131.54
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Warum jetzt?",
+   "ar": "لماذا الآن؟",
+   "start": 131.89,
+   "end": 133.49
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Weil es mein Projekt ist. Und weil ich über Geld bisher nie gesprochen habe.",
+   "ar": "لأنه مشروعي. ولأنني لم أتحدث عن المال حتى الآن أبداً.",
+   "start": 133.84,
+   "end": 139.04
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Warum nicht?",
+   "ar": "لماذا لا؟",
+   "start": 139.39,
+   "end": 140.67
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Weil ich dachte, ich darf das nicht. Ich bin die Neue. Ich verdiene am wenigsten.",
+   "ar": "لأنني ظننت أنني لا أستطيع. أنا الجديدة. وأكسب الأقل.",
+   "start": 141.02,
+   "end": 146.66
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Geld ist kein Recht. Geld ist eine Entscheidung.",
+   "ar": "المال ليس حقاً. المال قرار.",
+   "start": 147.01,
+   "end": 151.45
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Das ist ein guter Satz.",
+   "ar": "هذه جملة جيدة.",
+   "start": 151.8,
+   "end": 153.88
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Dann benutze ihn.",
+   "ar": "إذاً استخدميها.",
+   "start": 154.23,
+   "end": 155.91
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Ich habe drei Minuten. Ich habe sie aufgeschrieben.",
+   "ar": "لديّ ثلاث دقائق. كتبتها.",
+   "start": 156.26,
+   "end": 159.74
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Lies sie mir vor.",
+   "ar": "اقرئيها لي.",
+   "start": 160.09,
+   "end": 161.85
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "«Zweitausendvierhundert Euro für ein Programm, das jeden Tag zwanzig Minuten spart. Bei zwölf Menschen sind das vier Stunden pro Woche.»",
+   "ar": "«ألفان وأربعمئة يورو لبرنامج يوفر عشرين دقيقة يومياً. مع اثني عشر شخصاً هذا أربع ساعات أسبوعياً.»",
+   "start": 162.2,
+   "end": 171.96
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Das ist stark.",
+   "ar": "هذا قوي.",
+   "start": 172.31,
+   "end": 173.79
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich habe es dreimal nachgerechnet. Ich hoffe, es stimmt.",
+   "ar": "حسبتها ثلاث مرات. آمل أن تكون صحيحة.",
+   "start": 174.79,
+   "end": 179.11
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 179.46,
+   "end": 184.26
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Die Abteilung hat dreitausend Euro.",
+   "ar": "لدى القسم ثلاثة آلاف يورو.",
+   "start": 184.61,
+   "end": 187.41
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ich soll erklären, wofür das Geld gut ist.",
+   "ar": "يجب أن أشرح فيما يُصرف المال.",
+   "start": 187.76,
+   "end": 191.68
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Zweitausendvierhundert Euro für ein Programm.",
+   "ar": "ألفان وأربعمئة يورو لبرنامج.",
+   "start": 192.03,
+   "end": 195.71
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Es sind zwanzig Minuten pro Tag.",
+   "ar": "إنها عشرون دقيقة يومياً.",
+   "start": 196.06,
+   "end": 199.06
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Geld ist kein Recht. Geld ist eine Entscheidung.",
+   "ar": "المال ليس حقاً. المال قرار.",
+   "start": 199.41,
+   "end": 203.49
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "«Wofür» fragt nach dem Zweck: wofür ist das Geld gut?",
+   "ar": "«wofür» تسأل عن الغرض: فيم يُصرف المال؟",
+   "start": 203.84,
+   "end": 208.84
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "«Sparen» heißt: weniger Zeit oder Geld brauchen.",
+   "ar": "«sparen» تعني: يحتاج وقتاً أو مالاً أقل.",
+   "start": 209.19,
+   "end": 213.43
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Nachrechnen» heißt: noch einmal prüfen, ob es stimmt.",
+   "ar": "«nachrechnen» تعني: يتحقق مرة أخرى من صحته.",
+   "start": 213.78,
+   "end": 218.22
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich werde nicht schweigen.",
+   "ar": "لن أصمت.",
+   "start": 219.22,
+   "end": 221.1
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und? Wie war es?",
+   "ar": "وماذا؟ كيف كان؟",
+   "start": 221.45,
+   "end": 223.29
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Zwölf Menschen in einem Raum. Und eine Liste an der Wand.",
+   "ar": "اثنا عشر شخصاً في غرفة. وقائمة على الحائط.",
+   "start": 223.64,
+   "end": 228.36
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Und wer hat angefangen?",
+   "ar": "ومن بدأ؟",
+   "start": 228.71,
+   "end": 231.03
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Herr Berger. Mit der Kaffeemaschine. Er hat drei Minuten geredet.",
+   "ar": "السيد بيرغر. بآلة القهوة. تحدث ثلاث دقائق.",
+   "start": 231.38,
+   "end": 237.26
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 237.61,
+   "end": 238.69
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Dann habe ich geredet. Meine drei Minuten. Langsam, mit den Zahlen.",
+   "ar": "ثم تحدثت أنا. ثلاث دقائق. ببطء، مع الأرقام.",
+   "start": 239.04,
+   "end": 244.72
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und die Reaktion?",
+   "ar": "ورد الفعل؟",
+   "start": 245.07,
+   "end": 247.15
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Zuerst nichts. Dann hat jemand gefragt: «Vier Stunden pro Woche?»",
+   "ar": "أولاً لا شيء. ثم سأل أحدهم: «أربع ساعات في الأسبوع؟»",
+   "start": 247.5,
+   "end": 254.26
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 254.61,
+   "end": 255.69
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Vier Stunden, die wir schon jetzt verlieren.»",
+   "ar": "قلت: «أربع ساعات نخسرها بالفعل الآن.»",
+   "start": 256.04,
+   "end": 260.56
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 260.91,
+   "end": 262.07
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Dann hat Sonja gesagt: «Und wie viel kostet die Kaffeemaschine?»",
+   "ar": "ثم قالت زونيا: «وكم تكلف آلة القهوة؟»",
+   "start": 262.42,
+   "end": 266.74
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Gute Frage.",
+   "ar": "سؤال جيد.",
+   "start": 267.09,
+   "end": 268.97
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Neunhundert Euro. Und niemand wusste, dass sie jedes Jahr gewartet werden muss.",
+   "ar": "تسعمئة يورو. ولم يعرف أحد أنها تحتاج صيانة سنوية.",
+   "start": 269.32,
+   "end": 274.76
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Und das hast du gesagt?",
+   "ar": "وقلتِ ذلك؟",
+   "start": 275.11,
+   "end": 277.03
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Ich hatte es aufgeschrieben. Nur für den Fall.",
+   "ar": "كنت قد كتبته. فقط في حال.",
+   "start": 277.38,
+   "end": 280.7
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 281.05,
+   "end": 282.01
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Dann war es still. Und dann hat Frau Reuter gesagt: «Wir rechnen das nach.»",
+   "ar": "ثم كان الصمت. ثم قالت السيدة رويتر: «سنحسب ذلك.»",
+   "start": 282.36,
+   "end": 288.28
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und das Ergebnis?",
+   "ar": "والنتيجة؟",
+   "start": 288.63,
+   "end": 290.31
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Am Ende haben wir beides bekommen. Das Programm und eine kleinere Kaffeemaschine.",
+   "ar": "في النهاية حصلنا على الاثنين. البرنامج وآلة قهوة أصغر.",
+   "start": 290.66,
+   "end": 296.9
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Beides?",
+   "ar": "الاثنان؟",
+   "start": 297.25,
+   "end": 298.37
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Beides, weil es am Ende nicht mehr Geld war. Es war nur besser verteilt.",
+   "ar": "الاثنان، لأن الأمر في النهاية لم يكن مالاً أكثر. كان فقط موزعاً بشكل أفضل.",
+   "start": 298.72,
+   "end": 304.36
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Und Herr Berger?",
+   "ar": "والسيد بيرغر؟",
+   "start": 304.71,
+   "end": 306.35
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Er war zufrieden. Er hat gesagt: «Ich hätte nicht gedacht, dass das Programm so viel bringt.»",
+   "ar": "كان راضياً. قال: «لم أكن أظن أن البرنامج يحقق كل هذا.»",
+   "start": 306.7,
+   "end": 312.7
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Das ist fast ein Kompliment.",
+   "ar": "هذه تقريباً مجاملة.",
+   "start": 313.05,
+   "end": 315.65
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Es ist ein Kompliment mit einem Aber.",
+   "ar": "إنها مجاملة مع «لكن».",
+   "start": 316.0,
+   "end": 319.44
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 319.79,
+   "end": 320.95
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich habe gezittert. Und ich habe es trotzdem gesagt.",
+   "ar": "كنت أرتجف. وقلتها على أي حال.",
+   "start": 321.3,
+   "end": 325.06
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Das nennt man Mut.",
+   "ar": "هذا ما يسمى شجاعة.",
+   "start": 325.41,
+   "end": 327.33
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Das nennt man Vorbereitung. Ich habe es zehn Mal geübt.",
+   "ar": "هذا ما يسمى تحضيراً. تدرّبت عليه عشر مرات.",
+   "start": 328.33,
+   "end": 332.25
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 332.6,
+   "end": 337.32
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Er hat drei Minuten geredet. Dann habe ich geredet.",
+   "ar": "تحدث هو ثلاث دقائق. ثم تحدثت أنا.",
+   "start": 337.67,
+   "end": 342.71
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Vier Stunden, die wir schon jetzt verlieren.",
+   "ar": "أربع ساعات نخسرها بالفعل الآن.",
+   "start": 343.06,
+   "end": 346.14
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Und wie viel kostet die Kaffeemaschine?",
+   "ar": "وكم تكلف آلة القهوة؟",
+   "start": 346.49,
+   "end": 349.73
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Wir rechnen das nach.",
+   "ar": "سنحسب ذلك.",
+   "start": 350.08,
+   "end": 352.2
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "«Warten» heißt hier: ein Gerät regelmäßig prüfen.",
+   "ar": "«warten» تعني هنا: يفحص جهازاً بانتظام.",
+   "start": 352.55,
+   "end": 357.35
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "«Verteilen» heißt: aufteilen, jedem etwas geben.",
+   "ar": "«verteilen» تعني: يوزع، يعطي كل واحد شيئاً.",
+   "start": 357.7,
+   "end": 362.58
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Es war nur besser verteilt.",
+   "ar": "كان فقط موزعاً بشكل أفضل.",
+   "start": 362.93,
+   "end": 365.37
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ich habe gezittert und es trotzdem gesagt.",
+   "ar": "كنت أرتجف وقلتها على أي حال.",
+   "start": 366.37,
+   "end": 369.57
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Und? Wie fühlst du dich jetzt?",
+   "ar": "وماذا؟ كيف تشعرين الآن؟",
+   "start": 369.92,
+   "end": 372.44
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Leer. Und ein bisschen stolz.",
+   "ar": "فارغة. وفخورة قليلاً.",
+   "start": 372.79,
+   "end": 375.75
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Ein bisschen?",
+   "ar": "قليلاً؟",
+   "start": 376.1,
+   "end": 377.5
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Sehr stolz. Aber ich sage es leise.",
+   "ar": "فخورة جداً. لكنني أقولها بهدوء.",
+   "start": 377.85,
+   "end": 381.01
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Warum leise?",
+   "ar": "لماذا بهدوء؟",
+   "start": 381.36,
+   "end": 383.12
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Weil ich Angst habe, dass es eingebildet klingt.",
+   "ar": "لأنني أخشى أن تبدو متعجرفة.",
+   "start": 383.47,
+   "end": 386.63
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Stolz sein ist nicht eingebildet.",
+   "ar": "أن تكون فخوراً ليس تعجرفاً.",
+   "start": 386.98,
+   "end": 389.78
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich übe es noch.",
+   "ar": "أعرف. ما زلت أتدرّب.",
+   "start": 390.13,
+   "end": 392.61
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Und was machst du mit dem Rest des Tages?",
+   "ar": "وماذا ستفعلين ببقية اليوم؟",
+   "start": 392.96,
+   "end": 395.56
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Ich habe meinem Sohn erzählt, dass ich vor zwölf Leuten geredet habe.",
+   "ar": "أخبرت ابني أنني تحدثت أمام اثني عشر شخصاً.",
+   "start": 395.91,
+   "end": 400.99
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 401.34,
+   "end": 402.46
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Er hat gefragt: «Haben sie geklatscht?»",
+   "ar": "سأل: «هل صفقوا؟»",
+   "start": 402.81,
+   "end": 405.89
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 406.24,
+   "end": 407.32
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Nein. Aber sie haben zugehört.»",
+   "ar": "قلت: «لا. لكنهم استمعوا.»",
+   "start": 407.67,
+   "end": 411.79
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Er hat recht. Klatschen wäre besser.",
+   "ar": "معك حق. التصفيق كان سيكون أفضل.",
+   "start": 412.14,
+   "end": 415.22
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Dann klatsche ich jetzt.» Und dann hat er geklatscht. Allein, in der Küche.",
+   "ar": "قال: «إذاً سأصفق الآن.» ثم صفق. وحده، في المطبخ.",
+   "start": 415.57,
+   "end": 422.05
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Das ist das Beste, was ich heute gehört habe.",
+   "ar": "هذا أفضل شيء سمعته اليوم.",
+   "start": 422.4,
+   "end": 425.48
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich habe mich hingesetzt und gelacht.",
+   "ar": "جلست وضحكت.",
+   "start": 425.83,
+   "end": 428.47
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und was hast du gelernt?",
+   "ar": "وماذا تعلمتِ؟",
+   "start": 428.82,
+   "end": 430.9
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dass es nicht um Geld geht. Es geht darum, wer die Zahlen erklärt.",
+   "ar": "أن الأمر لا يتعلق بالمال. يتعلق بمن يشرح الأرقام.",
+   "start": 431.25,
+   "end": 435.77
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Das ist ein Satz für ein Buch.",
+   "ar": "هذه جملة لكتاب.",
+   "start": 436.12,
+   "end": 438.88
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Das ist ein Satz für mein Heft.",
+   "ar": "هذه جملة لدفترى.",
+   "start": 439.23,
+   "end": 441.91
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und morgen?",
+   "ar": "وغداً؟",
+   "start": 442.26,
+   "end": 443.62
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Morgen installiere ich das Programm. Und dann rechne ich noch einmal nach, ob die vier Stunden stimmen.",
+   "ar": "غداً سأثبّت البرنامج. ثم سأحسب مرة أخرى إن كانت الأربع ساعات صحيحة.",
+   "start": 443.97,
+   "end": 451.13
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Und wenn nicht?",
+   "ar": "وإذا لم تكن؟",
+   "start": 451.48,
+   "end": 453.32
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Dann sage ich es. Vor allen. Das habe ich jetzt geübt.",
+   "ar": "إذاً سأقولها. أمام الجميع. لقد تدرّبت على ذلك الآن.",
+   "start": 453.67,
+   "end": 457.87
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Anna, du bist nicht mehr die Neue.",
+   "ar": "آنا، أنت لم تعودي الجديدة.",
+   "start": 458.22,
+   "end": 460.98
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Nein. Ich bin die, die die Zahlen kennt.",
+   "ar": "لا. أنا التي تعرف الأرقام.",
+   "start": 461.98,
+   "end": 465.7
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 466.05,
+   "end": 470.25
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Leer und ein bisschen stolz.",
+   "ar": "فارغة وفخورة قليلاً.",
+   "start": 470.6,
+   "end": 473.44
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Haben sie geklatscht?",
+   "ar": "هل صفقوا؟",
+   "start": 473.79,
+   "end": 475.55
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Dann klatsche ich jetzt.",
+   "ar": "إذاً سأصفق الآن.",
+   "start": 475.9,
+   "end": 477.5
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Es geht darum, wer die Zahlen erklärt.",
+   "ar": "الأمر يتعلق بمن يشرح الأرقام.",
+   "start": 477.85,
+   "end": 481.21
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "«Eingebildet» heißt: zu viel von sich selbst überzeugt.",
+   "ar": "«eingebildet» تعني: مقتنع بنفسه أكثر من اللازم.",
+   "start": 481.56,
+   "end": 486.04
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "«Klatschen» heißt: mit den Händen Beifall geben.",
+   "ar": "«klatschen» تعني: يصفق بيديه.",
+   "start": 486.39,
+   "end": 490.31
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "«Installieren» heißt: ein Programm auf den Computer bringen.",
+   "ar": "«installieren» تعني: يضع برنامجاً على الحاسوب.",
+   "start": 490.66,
+   "end": 495.26
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ich bin die, die die Zahlen kennt.",
+   "ar": "أنا التي تعرف الأرقام.",
+   "start": 496.26,
+   "end": 499.1
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 499.45,
+   "end": 504.21
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Wie viel Geld hat die Abteilung?",
+   "ar": "كم مالاً لدى القسم؟",
+   "start": 504.56,
+   "end": 507.04
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Dreitausend Euro.",
+   "ar": "ثلاثة آلاف يورو.",
+   "start": 507.39,
+   "end": 509.75
+  },
+  {
+   "n": 130,
+   "speaker": "Jonas",
+   "en": "Was kostet das Programm?",
+   "ar": "كم يكلف البرنامج؟",
+   "start": 510.1,
+   "end": 512.5
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Zweitausendvierhundert Euro.",
+   "ar": "ألفان وأربعمئة يورو.",
+   "start": 512.85,
+   "end": 515.69
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Was kostet die Kaffeemaschine?",
+   "ar": "كم تكلف آلة القهوة؟",
+   "start": 516.04,
+   "end": 518.36
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Neunhundert Euro, plus Wartung.",
+   "ar": "تسعمئة يورو، بالإضافة إلى الصيانة.",
+   "start": 519.36,
+   "end": 522.24
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 522.59,
+   "end": 525.39
+  },
+  {
+   "n": 135,
+   "speaker": "Jonas",
+   "en": "Wie viel Geld hat die Abteilung?",
+   "ar": "كم مالاً لدى القسم؟",
+   "start": 525.74,
+   "end": 528.46
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Dreitausend Euro.",
+   "ar": "ثلاثة آلاف يورو.",
+   "start": 528.81,
+   "end": 531.09
+  },
+  {
+   "n": 137,
+   "speaker": "Jonas",
+   "en": "Was kostet das Programm?",
+   "ar": "كم يكلف البرنامج؟",
+   "start": 531.44,
+   "end": 533.56
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Zweitausendvierhundert Euro.",
+   "ar": "ألفان وأربعمئة يورو.",
+   "start": 533.91,
+   "end": 537.15
+  },
+  {
+   "n": 139,
+   "speaker": "Jonas",
+   "en": "Was kostet die Kaffeemaschine?",
+   "ar": "كم تكلف آلة القهوة؟",
+   "start": 537.5,
+   "end": 540.18
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Neunhundert Euro, plus Wartung.",
+   "ar": "تسعمئة يورو، بالإضافة إلى الصيانة.",
+   "start": 541.18,
+   "end": 544.66
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 545.01,
+   "end": 550.57
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Wie viele Minuten hat Anna? Ihre Runde.",
+   "ar": "كم دقيقة لدى آنا؟ دوركم.",
+   "start": 550.92,
+   "end": 554.16
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Drei Minuten.",
+   "ar": "ثلاث دقائق.",
+   "start": 559.84,
+   "end": 561.6
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Wie viel Zeit spart das Programm? Ihre Runde.",
+   "ar": "كم وقتاً يوفر البرنامج؟ دوركم.",
+   "start": 561.95,
+   "end": 566.35
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Zwanzig Minuten pro Tag, vier Stunden pro Woche.",
+   "ar": "عشرون دقيقة يومياً، أربع ساعات أسبوعياً.",
+   "start": 572.03,
+   "end": 576.63
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Was bekommt die Abteilung am Ende? Ihre Runde.",
+   "ar": "ماذا يحصل عليه القسم في النهاية؟ دوركم.",
+   "start": 576.98,
+   "end": 581.26
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Das Programm und eine kleinere Kaffeemaschine.",
+   "ar": "البرنامج وآلة قهوة أصغر.",
+   "start": 586.94,
+   "end": 590.7
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Wer klatscht am Abend? Ihre Runde.",
+   "ar": "من يصفق في المساء؟ دوركم.",
+   "start": 591.05,
+   "end": 594.41
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Ihr Sohn. Allein in der Küche.",
+   "ar": "ابنها. وحده في المطبخ.",
+   "start": 595.41,
+   "end": 598.61
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: Verben mit Präpositionen. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: الأفعال مع حروف الجر. استمعوا إلى الأمثلة.",
+   "start": 598.96,
+   "end": 604.44
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Ich habe über Geld gesprochen.",
+   "ar": "تحدثت عن المال.",
+   "start": 604.79,
+   "end": 607.27
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Ich habe mich über die Kaffeemaschine geärgert.",
+   "ar": "غضبت من آلة القهوة.",
+   "start": 607.62,
+   "end": 611.1
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Wir haben uns für das Programm entschieden.",
+   "ar": "قررنا اختيار البرنامج.",
+   "start": 611.45,
+   "end": 614.29
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Die Präposition gehört zum Verb: sprechen über, sich ärgern über, sich entscheiden für.",
+   "ar": "حرف الجر ينتمي إلى الفعل: يتحدث عن، يغضب من، يقرر اختيار.",
+   "start": 614.64,
+   "end": 622.44
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Frageformen: Worüber? Wofür? Woran? Und mit Personen: Über wen? Für wen?",
+   "ar": "صيغ السؤال: عن ماذا؟ لأي شيء؟ بماذا؟ ومع الأشخاص: عن من؟ لمن؟",
+   "start": 622.79,
+   "end": 631.39
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Achtung: Die Präposition bestimmt den Fall. «über» mit Akkusativ, «mit» mit Dativ.",
+   "ar": "انتبهوا: حرف الجر يحدد الحالة. «über» مع النصب، و«mit» مع الجر.",
+   "start": 632.39,
+   "end": 641.95
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 642.3,
+   "end": 646.9
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Die Abteilung hat dreitausend Euro.",
+   "ar": "لدى القسم ثلاثة آلاف يورو.",
+   "start": 647.25,
+   "end": 650.25
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich habe über Geld gesprochen.",
+   "ar": "تحدثت عن المال.",
+   "start": 650.6,
+   "end": 653.12
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Wir haben uns für das Programm entschieden.",
+   "ar": "قررنا اختيار البرنامج.",
+   "start": 653.47,
+   "end": 656.19
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Vier Stunden pro Woche.",
+   "ar": "أربع ساعات في الأسبوع.",
+   "start": 656.54,
+   "end": 658.86
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Geld ist kein Recht. Geld ist eine Entscheidung.",
+   "ar": "المال ليس حقاً. المال قرار.",
+   "start": 659.21,
+   "end": 663.41
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Es war nur besser verteilt.",
+   "ar": "كان فقط موزعاً بشكل أفضل.",
+   "start": 663.76,
+   "end": 666.32
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Es geht darum, wer die Zahlen erklärt.",
+   "ar": "الأمر يتعلق بمن يشرح الأرقام.",
+   "start": 666.67,
+   "end": 669.91
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ich bin die, die die Zahlen kennt.",
+   "ar": "أنا التي تعرف الأرقام.",
+   "start": 670.91,
+   "end": 673.55
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Geld im Team.",
+   "ar": "التمرين الأخير: ست جمل عن المال في الفريق.",
+   "start": 673.9,
+   "end": 678.06
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Wenn über Geld gestritten wird, frage ich zuerst nach den Zahlen.",
+   "ar": "إذا تخاصم الناس على المال، أسأل أولاً عن الأرقام.",
+   "start": 678.41,
+   "end": 682.93
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ich spreche über Kosten und über Zeit, nicht über Geschmack.",
+   "ar": "أتحدث عن التكاليف وعن الوقت، لا عن الذوق.",
+   "start": 683.28,
+   "end": 687.6
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ich höre mir auch den Vorschlag an, der mir nicht gefällt.",
+   "ar": "أستمع أيضاً إلى الاقتراح الذي لا يعجبني.",
+   "start": 687.95,
+   "end": 692.23
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Ich achte darauf, dass niemand allein entscheidet.",
+   "ar": "أحرص على ألا يقرر أحد وحده.",
+   "start": 692.58,
+   "end": 696.3
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Und ich sage am Ende, was ich denke, auch wenn es unbequem ist.",
+   "ar": "وفي النهاية أقول ما أفكر فيه، حتى لو كان غير مريح.",
+   "start": 696.65,
+   "end": 701.29
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Über Geld zu sprechen ist einfacher, wenn man es einmal getan hat.",
+   "ar": "الحديث عن المال أسهل إذا فعله المرء مرة واحدة.",
+   "start": 702.29,
+   "end": 706.81
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 707.16,
+   "end": 712.92
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer eins. Die Abteilung hat dreitausend Euro.",
+   "ar": "الجملة الأولى: لدى القسم ثلاثة آلاف يورو.",
+   "start": 713.27,
+   "end": 717.95
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Abteilung hat dreitausend Euro. Ihre Runde.",
+   "ar": "ومرة أخرى: لدى القسم ثلاثة آلاف يورو. دوركم.",
+   "start": 718.3,
+   "end": 723.66
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich habe drei Minuten.",
+   "ar": "الجملة الثانية: لديّ ثلاث دقائق.",
+   "start": 729.34,
+   "end": 732.86
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe drei Minuten. Ihre Runde.",
+   "ar": "ومرة أخرى: لديّ ثلاث دقائق. دوركم.",
+   "start": 733.21,
+   "end": 738.17
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich habe über Geld gesprochen.",
+   "ar": "الجملة الثالثة: تحدثت عن المال.",
+   "start": 743.85,
+   "end": 747.81
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe über Geld gesprochen. Ihre Runde.",
+   "ar": "ومرة أخرى: تحدثت عن المال. دوركم.",
+   "start": 748.16,
+   "end": 753.4
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Nummer vier. Vier Stunden pro Woche.",
+   "ar": "الجملة الرابعة: أربع ساعات في الأسبوع.",
+   "start": 759.08,
+   "end": 762.84
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Noch einmal: Vier Stunden pro Woche. Ihre Runde.",
+   "ar": "ومرة أخرى: أربع ساعات في الأسبوع. دوركم.",
+   "start": 763.19,
+   "end": 768.23
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Wir rechnen das nach.",
+   "ar": "الجملة الخامسة: سنحسب ذلك.",
+   "start": 773.91,
+   "end": 777.59
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir rechnen das nach. Ihre Runde.",
+   "ar": "ومرة أخرى: سنحسب ذلك. دوركم.",
+   "start": 777.94,
+   "end": 782.5
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Wir haben beides bekommen.",
+   "ar": "الجملة السادسة: حصلنا على الاثنين.",
+   "start": 788.18,
+   "end": 791.1
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir haben beides bekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: حصلنا على الاثنين. دوركم.",
+   "start": 791.45,
+   "end": 796.49
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Es war nur besser verteilt.",
+   "ar": "الجملة السابعة: كان فقط موزعاً بشكل أفضل.",
+   "start": 802.17,
+   "end": 805.97
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es war nur besser verteilt. Ihre Runde.",
+   "ar": "ومرة أخرى: كان فقط موزعاً بشكل أفضل. دوركم.",
+   "start": 806.32,
+   "end": 811.04
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich habe gezittert.",
+   "ar": "الجملة الثامنة: كنت أرتجف.",
+   "start": 816.72,
+   "end": 820.04
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe gezittert. Ihre Runde.",
+   "ar": "ومرة أخرى: كنت أرتجف. دوركم.",
+   "start": 820.39,
+   "end": 825.07
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Nummer neun. Es geht darum, wer die Zahlen erklärt.",
+   "ar": "الجملة التاسعة: الأمر يتعلق بمن يشرح الأرقام.",
+   "start": 830.75,
+   "end": 835.71
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es geht darum, wer die Zahlen erklärt. Ihre Runde.",
+   "ar": "ومرة أخرى: الأمر يتعلق بمن يشرح الأرقام. دوركم.",
+   "start": 836.06,
+   "end": 841.3
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich bin die, die die Zahlen kennt.",
+   "ar": "الجملة العاشرة: أنا التي تعرف الأرقام.",
+   "start": 846.98,
+   "end": 851.26
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin die, die die Zahlen kennt. Ihre Runde.",
+   "ar": "ومرة أخرى: أنا التي تعرف الأرقام. دوركم.",
+   "start": 852.26,
+   "end": 857.58
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 863.26,
+   "end": 865.9
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über Geld, ohne über Ihr eigenes zu sprechen.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن المال، دون التحدث عن مالكم.",
+   "start": 866.25,
+   "end": 873.29
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «sprechen über», «sich entscheiden für» und «achten auf».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«sprechen über» و«sich entscheiden für» و«achten auf».",
+   "start": 873.64,
+   "end": 882.68
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Es geht darum, wer die Zahlen erklärt» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «الأمر يتعلق بمن يشرح الأرقام» بصوت عالٍ.",
+   "start": 883.03,
+   "end": 889.83
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 890.18,
+   "end": 896.06
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 896.41,
+   "end": 901.13
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 901.48,
+   "end": 906.32
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge wird Anna zu einer Fortbildung geschickt, und sie fährt zum ersten Mal allein weg.",
+   "ar": "في الحلقة القادمة تُرسل آنا إلى دورة تدريبية، وتسافر وحدها لأول مرة.",
+   "start": 906.67,
+   "end": 914.23
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 914.58,
+   "end": 919.5
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 919.85,
+   "end": 925.61
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 925.96,
+   "end": 931.04
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B2.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الثاني.",
+   "start": 931.39,
+   "end": 936.11
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 936.46,
+   "end": 940.3
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 940.65,
+   "end": 945.89
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 946.24,
+   "end": 949.92
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 950.27,
+   "end": 953.91
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 209,
+  "ver": "c3377c75",
+  "prefix": "de-b2-ep08"
+ }
+}
