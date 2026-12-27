@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep17",
+ "order": 17,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die Rede",
+ "titleAr": "الكلمة",
+ "durationSeconds": 1018.91,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24835260,
+   "sha256": "74ab12ed1dd73fb223427e6764d1f4a147b05d892263df31ebfaa3270e8872ca"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17209260,
+   "sha256": "c1cd2ea0ba91545be2535ef6ab412b17b0020d4c006f03abfd17e894b782a7ac"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13977726,
+   "sha256": "46917a7a67e20e83092e0f7c181a5d39d3d8dc36408ed363e8b2a23959ca07a7"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 235,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 235,
+  "ver": "826ea6eb",
+  "prefix": "de-b2-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 21352,
+ "arVttSha256": "95dc68c14af391727f85e4d3250c89f323943b4f894d1dba63306c66bfd1f7d7",
+ "arabicLatinLines": []
+}
