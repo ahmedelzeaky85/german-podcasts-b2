@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep02",
+ "order": 2,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die Antwort",
+ "titleAr": "الجواب",
+ "durationSeconds": 977.95,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23524212,
+   "sha256": "091f697d6b91c69054682d80b2275503fcae83fec13454d2f63cd2d2cb4e1f11"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16344975,
+   "sha256": "a9c660b5505b9243d58c8d4d80d7f6bc1bbb1660b7a8f3f2150c394fbe80c56a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13215332,
+   "sha256": "a4fb80efbd1810e0bf287893de9b494f7d809793a24919792831fad05539d30b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 229,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 229,
+  "ver": "68030a93",
+  "prefix": "de-b2-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 20758,
+ "arVttSha256": "234cbb8dff306e85a6824ee58adb661c0fb4e9c31b6a7614389a324d938613d1",
+ "arabicLatinLines": []
+}
