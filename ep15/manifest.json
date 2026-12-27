@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep15",
+ "order": 15,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die Bewerbung",
+ "titleAr": "التقديم على الوظيفة",
+ "durationSeconds": 1042.71,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25641017,
+   "sha256": "70313d03ac3eb8cccb71989fc95a4cd3b4795fa790173b4db49e6415555bab2e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17768285,
+   "sha256": "c74cef40134480a826836bf45def7fd17ccdcf6c6e8f863785822f42987e834d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14290288,
+   "sha256": "2801b74263ae70b3c038308232b0058acff718a0d7a2c7089a5a4b792195dd7c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 247,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 247,
+  "ver": "c36ebf66",
+  "prefix": "de-b2-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 22770,
+ "arVttSha256": "3052eac79cd02bfae973cfe0272f0763b929c2f050327f1053b081da97194731",
+ "arabicLatinLines": []
+}
