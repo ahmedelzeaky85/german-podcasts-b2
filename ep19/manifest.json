@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep19",
+ "order": 19,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die Nachfolgerin",
+ "titleAr": "الخَلَف",
+ "durationSeconds": 1030.6,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25293287,
+   "sha256": "113f6ae5a94b45e8395da75489657937a1803916fd3a492df5a2afcc556f0172"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17547159,
+   "sha256": "9cf1399e3bf521beb081b70b76ad8bdf6d354ded26728413494a8f29c8f9b322"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14141289,
+   "sha256": "81a331b53d0f075ebf3eaaffc45f4590919446a531f40f8d95f070201d752f0b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 242,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 242,
+  "ver": "8d1035fe",
+  "prefix": "de-b2-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 22110,
+ "arVttSha256": "380559671ff14e4772fc375c03395cd1df69a83afea6f1aaf72fc779c1d84785",
+ "arabicLatinLines": []
+}
