@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep05",
+ "order": 5,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Das Gespräch",
+ "titleAr": "الحديث",
+ "durationSeconds": 963.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23205918,
+   "sha256": "76a840e0df8316b01036643176443fe55fd23d3343c547634f191eb2c23eaf73"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16090098,
+   "sha256": "91b5a275d76658b09994bbe1e035fe968aaf7d59328eb8f09156fd11b996b7b8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13055717,
+   "sha256": "5e6adc515c9c29a1930301b8e181f212d8b3feef222b3e826b8ef83b5bed400f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 219,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 219,
+  "ver": "afe6dd49",
+  "prefix": "de-b2-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 20214,
+ "arVttSha256": "a46591f13e56a86766796bb85d716c68e768c69cbe5b86dd18945ec8ce9b3919",
+ "arabicLatinLines": []
+}
