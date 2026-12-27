@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep13",
+ "order": 13,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Nein",
+ "titleAr": "لا",
+ "durationSeconds": 1028.24,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24971204,
+   "sha256": "a4c3229bac95f3e5fc5ec632b2d6f287dbd01d44397d0df58722eadf9b9303df"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17288271,
+   "sha256": "e7ac0edcb4810164afef72330e911645032eda7a571066640c02c532b3e7f15b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13964673,
+   "sha256": "d1c3621742815f6681229b06b69ddba35f0773f8f1613783dda3d10e4ffcfcff"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 250,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 250,
+  "ver": "2bd49a17",
+  "prefix": "de-b2-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 22245,
+ "arVttSha256": "f8fd31ef6e1806a6264706a41016f87f0851dd2815b80ee5ca1c6b37f5f16ab2",
+ "arabicLatinLines": []
+}
