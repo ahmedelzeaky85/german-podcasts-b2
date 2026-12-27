@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep11",
+ "order": 11,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Das Jahresgespräch",
+ "titleAr": "الحديث السنوي",
+ "durationSeconds": 1020.41,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24858727,
+   "sha256": "ec0860e5c4f018e5b1ba474b57b8baf7a006bfb20305e6603d491277b2837d8c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17262517,
+   "sha256": "349e3c7f5302b2c2e863d92bb179f8f9f9ea6c013dd0f8a23fd0e7474f1e2a00"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13901472,
+   "sha256": "525a6759effd1efc87fbee722a54f971956a54c6f9033f3fa4fcc6da99ec24cf"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 237,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 237,
+  "ver": "6e4569a3",
+  "prefix": "de-b2-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 21508,
+ "arVttSha256": "4fbadf75a082b08ddb43f6aa5794e1a91c2981e409713d8b74bd760262449c35",
+ "arabicLatinLines": []
+}
