@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep18",
+ "order": 18,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Die Kündigung",
+ "titleAr": "الاستقالة",
+ "durationSeconds": 1025.34,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24984207,
+   "sha256": "a87dec2d6a09c338bbff1e207db5fa9fe7192a24e771f2bf7e10a41b94a5c1fa"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17323588,
+   "sha256": "05a132caae54caa1c8f302a1cac47285670f3e9ebd8a591337d691df93f08beb"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13998326,
+   "sha256": "29637718f8e2533ab14b55ea165ff3c78b66831950a667d52a78cc79d361723c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 240,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 240,
+  "ver": "1c292f68",
+  "prefix": "de-b2-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 21144,
+ "arVttSha256": "69de8cab3cd74e19243bb1c099680c60091f5c78d3c99a65ddb0cd555c2eccb3",
+ "arabicLatinLines": []
+}
