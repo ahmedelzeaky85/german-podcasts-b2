@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep03",
+ "order": 3,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Der erste Tag",
+ "titleAr": "اليوم الأول",
+ "durationSeconds": 929.32,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22213014,
+   "sha256": "59ef17dc7f216953d589008424e3db59ce9b8524b279734f54c18cdc00961c1d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15457138,
+   "sha256": "47f37519de5888d3dcf86b41b99d8446053aec2c5ef564cbd9aa56fd5b650152"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12511320,
+   "sha256": "c1e5d01b901228c361b7fc9debbc66ad75258335c77b268b3e19eab5410c4a86"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 212,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 212,
+  "ver": "1020aea8",
+  "prefix": "de-b2-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 19415,
+ "arVttSha256": "86b40f948cf1159cb40bf678c2db18109f5c603aae30a0b441e0e95d6c755eda",
+ "arabicLatinLines": []
+}
