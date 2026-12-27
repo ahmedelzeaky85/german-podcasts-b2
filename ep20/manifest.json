@@ -1,0 +1,41 @@
+{
+ "id": "de-b2-ep20",
+ "order": 20,
+ "level": "B2",
+ "language": "de",
+ "titleEn": "Vier Blätter",
+ "titleAr": "أربع ورقات",
+ "durationSeconds": 1016.1,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24555406,
+   "sha256": "99a1f612f82a102d1c03204a510fb0d54148de66ae3e6c8cf58f6710b0be64f1"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17089134,
+   "sha256": "c69106b1add8c1bf2377b8f51b5d5172a3af0c816c73ae1c6998f233a1b62cf3"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13886471,
+   "sha256": "70e4a5e6a317c79a62632d0b94845182bc258dc1de56bff0859bd3a355828ca1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 228,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 228,
+  "ver": "1f8d7ff5",
+  "prefix": "de-b2-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 21371,
+ "arVttSha256": "ab7c8f39acb5413ceefc07667235a5fa1e02529e80e39bfdadb0d2ff1cd18dc4",
+ "arabicLatinLines": []
+}
